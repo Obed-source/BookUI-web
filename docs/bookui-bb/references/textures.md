@@ -166,7 +166,7 @@ bolt:40x32 coast:40x32 dune:40x32 eye:40x32 flow:40x32 host:40x32 raiser:40x32 r
 ## trims/items/
 boots_trim chestplate_trim helmet_trim leggings_trim
 
-# entity/ - UNFOLDED mob skins (UV sheets), not a mob picture. Rarely useful
+# entity/ - mobs. The editor draws them in 3D when it exports the .bookui; without it they are flat UV sheets
 ## entity/allay/
 allay:29x32
 ## entity/armadillo/

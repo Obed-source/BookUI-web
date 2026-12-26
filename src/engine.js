@@ -1203,9 +1203,17 @@ const BL = (() => {
         if (rest) this.softBreak();
       }
     }
+    /** A picture w px wide that does not fit in what is left of the line goes to the next one, like a word. */
+    room(w, a) {
+      if (this.segDepth > 0 || this.inCell || a.has('float') || this.lineEmpty() || this.abs() + w <= this.edge()) return;
+      this.softBreak();
+    }
     softBreak() { const keep = this.br; this.br = 0; this.endLine(); this.br = keep; }
     decorate(mark, click, hover) { this.cur.decorateTail(mark, click || this.st.click, hover || this.st.hover); }
     leaf(n, a) {
+      if (n.name === 'skin' && skinRows(n.value || '').length) this.room(skinWidth(n.value) - 1, a);
+      else if (n.name === 'model' && model(n.value || '').frames.length) this.room(model(n.value).width - 1, a);
+      else if (n.name === 'sprite' && D.vanillaIcons) this.room(this.px(a.get('w'), 9) - 1, a);
       const mark = this.cur.mark(), w = this.w, cur = this.cur;
       switch (n.name) {
         case 'sp': cur.sp(this.px(n.value, 0)); break;
@@ -1294,8 +1302,9 @@ const BL = (() => {
     /** [frame=cuadrado|redondo|puntas icon= color= size=]: an advancement frame that behaves like an [img]. */
     frame(n, a) {
       if (this.inCell) { this.issues.push('marco ignorado: dentro de una tabla no caben (cada fila mide una línea)'); return; }
-      const f = framed(n, this.issues, v => this.col(v, C.WHITE)), cur = this.cur;
-      const mark = cur.mark(), zx = this.abs(), size = FRAME_SIZES[f.k], lines = Math.trunc((size + 8) / 9);
+      const f = framed(n, this.issues, v => this.col(v, C.WHITE));
+      this.room(FRAME_SIZES[f.k], a);
+      const cur = this.cur, mark = cur.mark(), zx = this.abs(), size = FRAME_SIZES[f.k], lines = Math.trunc((size + 8) / 9);
       const hover = this.hoverComp(a), click = this.click(a), floating = a.has('float');
       if (f.icon && isAnimated(f.icon)) this.ctx.animated = true;
       cur.frame(f, this.ctx.glintFrame);
@@ -1316,6 +1325,7 @@ const BL = (() => {
             + 'imágenes propias, de 8 a 160; los mobs y modelos tienen tamaño fijo)');
         } else name = sized;
       }
+      if (NAMES.has(name)) this.room(glyphAdvance(name) - 1, a); else if (hasPic(name)) this.room(picWidth(name) - 1, a);
       const cur = this.cur, mark = cur.mark();
       const tint = this.col(a.get('tint') ?? a.get('color'), C.WHITE);
       const hover = this.hoverComp(a);

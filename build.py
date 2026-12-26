@@ -21,7 +21,7 @@ OUT = ROOT / 'dist'
 CACHE = ROOT / '.cache'
 RELEASE = re.compile(r'\d+(\.\d+)+')
 MANIFEST = 'https://piston-meta.mojang.com/mc/game/version_manifest_v2.json'
-PARTS = ('head.html', 'lang.js', 'engine.js', 'assets.js', 'library.js', 'visual.js', 'tabs.js', 'menu.js', 'app.js')
+PARTS = ('head.html', 'lang.js', 'engine.js', 'assets.js', 'entities.js', 'library.js', 'visual.js', 'tabs.js', 'menu.js', 'app.js')
 DATA = re.compile(r'\.(txt|frames|zip|bookui)$')          # what the editor needs of the plugin's jar
 
 
@@ -133,9 +133,9 @@ def pack(files, raw=False):
     return buf.getvalue() if raw else base64.b64encode(buf.getvalue()).decode()
 
 
-TITLE = 'BookUI Editor - Custom Minecraft Book Maker for Paper Servers'
+TITLE = 'BookUI Editor - Custom Minecraft Book Maker for Spigot and Paper'
 ABOUT = ('Design interactive Minecraft books in your browser: images, animations, inventories, tables and buttons. '
-         'Export them to the BookUI plugin for Paper servers.')
+         'Export them to the BookUI plugin for Spigot, Paper, Purpur and Folia servers.')
 
 
 def seo(site):
@@ -176,6 +176,7 @@ def editor(jar, es, links, site, library):
         words = names(z, es)
         icon = base64.b64encode(z.read('assets/minecraft/textures/item/writable_book.png')).decode()
         game.append(('models.json', models(z)))
+        game.append(('entities.txt', (ROOT / 'src' / 'entities.txt').read_bytes()))
     pv = info.get('pack_version', 0)
     if isinstance(pv, dict):
         pv = pv.get('resource_major', pv.get('resource', 0))

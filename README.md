@@ -7,7 +7,7 @@
 [![Plugin](https://img.shields.io/github/v/release/Obed-source/BookUI?label=BookUI&color=97ca00)](https://github.com/Obed-source/BookUI)
 [![License](https://img.shields.io/badge/license-MIT-007ec6)](LICENSE)
 
-A visual editor for interactive Minecraft books, in the browser. The books are exported for the [BookUI plugin](https://github.com/Obed-source/BookUI), which shows them on Paper servers.
+A visual editor for interactive Minecraft books, in the browser. The books are exported for the [BookUI plugin](https://github.com/Obed-source/BookUI), which shows them on Spigot, Paper, Purpur and Folia servers.
 
 ![A book made with the editor](static/preview.png)
 

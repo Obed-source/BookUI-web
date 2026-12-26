@@ -545,6 +545,7 @@ async function initAssets(theme) {
     Fonts.theme = theme === 'template-1' ? null : await open(theme);     // only what it changes over template-1
     await Dyn.loadMeta();
     Inv.load(await Fonts.client.text('models.json'), await Fonts.plugin.text('entitymodels.txt'));
+    Ent.load(await Fonts.client.text('entities.txt'));
     Fonts.fonts.clear(); Fonts.textures.clear(); Fonts.tintCache.clear(); obfCache.clear(); renderCache.clear(); Dyn.reset();
     const ids = ['minecraft:default', ...Fonts.pack.names().map(n => /^assets\/bookui\/font\/(.+)\.json$/.exec(n)).filter(Boolean).map(m => 'bookui:' + m[1])];
     let done = 0;

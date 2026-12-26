@@ -2,6 +2,12 @@
 
 Open the **Elements** panel and search by name, in English or Spanish. Click a picture to put it at the caret, or drag it to the page.
 
+## Mobs
+
+Mobs are in **Elements** with the other pictures of the game. The editor folds the texture over the model of the mob and puts the finished picture in the `.bookui` file, 48 px high unless you choose another size.
+
+> The plugin does not make these pictures. A `.bb` file written by hand shows the flat texture until you open it in the editor and export it.
+
 ## Your own pictures
 
 Use **Import image**, or drop the file on the editor. PNG, JPG, WebP and GIF work. GIFs play on their own in the double page, and show one still picture in the normal book.

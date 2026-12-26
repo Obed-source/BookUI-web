@@ -2,6 +2,12 @@
 
 Abre el panel **Elementos** y busca por nombre, en inglés o en español. Haz clic en una imagen para ponerla donde está el cursor, o arrástrala a la página.
 
+## Criaturas
+
+Las criaturas están en **Elementos** con las demás imágenes del juego. El editor dobla la textura sobre el modelo de la criatura y guarda la imagen terminada en el archivo `.bookui`, con 48 px de alto si no eliges otro tamaño.
+
+> El plugin no crea estas imágenes. Un archivo `.bb` escrito a mano muestra la textura plana hasta que lo abres en el editor y lo exportas.
+
 ## Tus propias imágenes
 
 Usa **Importar imagen**, o suelta el archivo sobre el editor. Sirven PNG, JPG, WebP y GIF. Los GIF se mueven solos en la doble página, y muestran una imagen quieta en el libro normal.

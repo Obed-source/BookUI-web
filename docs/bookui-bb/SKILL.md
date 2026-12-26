@@ -1,6 +1,6 @@
 ---
 name: bookui-bb
-description: Write, edit and debug BookUI books (.bb BBCode for the Minecraft Paper plugin BookUI and its web editor). Use for any book/guide/menu page with text styles, colors, links, buttons, hovers, item/block icons, GIFs, glint, animations, inventories, crafting and all workstation GUIs (anvil, enchanting, furnace, brewing, smithing, stonecutter, grindstone, crafter, hopper), tables, progress bars, advancement frames and toasts, tabs, toggles, variables, [if]/[else] conditions, placeholders, macros.
+description: Write, edit and debug BookUI books (.bb BBCode for the Minecraft plugin BookUI (Spigot, Paper, Purpur, Folia) and its web editor). Use for any book/guide/menu page with text styles, colors, links, buttons, hovers, item/block icons, GIFs, glint, animations, inventories, crafting and all workstation GUIs (anvil, enchanting, furnace, brewing, smithing, stonecutter, grindstone, crafter, hopper), tables, progress bars, advancement frames and toasts, tabs, toggles, variables, [if]/[else] conditions, placeholders, macros.
 ---
 
 # BookUI BB (`.bb`) spec for code generation
@@ -28,7 +28,7 @@ Abbrev: px=pixels, ln=page lines (9 px each), W=page width, attr=attribute, def=
 
    | Ed. | W | ln | What | Client |
    |---|---|---|---|---|
-   | D (dialog) | **128 px** | **19** | double page, animated, live data | Paper 1.21.7+ & player 1.21.6+ |
+   | D (dialog) | **128 px** | **19** | double page, animated, live data | Spigot 1.21.6+ or Paper/Purpur/Folia 1.21.7+ & player 1.21.6+ |
    | B (book) | **114 px** | **14** | vanilla written book, static | everyone else (1.20.6+) |
 
    Same source renders in BOTH. Either fit 114x14, or branch with `[if dialog]`/`[if book]` (§7).
@@ -262,12 +262,13 @@ D refreshes live (def 2 s); B = value at open. Width varies: leave room, right-a
 |---|---|---|
 | Item / block | `diamond`, `oak_stairs` | vanilla id, no `minecraft:`. As in inventory: blocks 3D (stairs, chests, beds, heads, banners too). 16 px |
 | Texture by path | `painting/earth`, `mob_effect/speed`, `gui/sprites/hud/heart/full`, `block/lava_still` | any in textures.md. `block/x` = flat face. Native size, shrunk to fit 100x64 |
+| Mob in 3D | `entity/creeper/creeper`, `entity/wolf/wolf` | any `entity/..` texture in textures.md, folded over its model. 48 px high, `size=` changes it. Only from the editor's `.bookui` export: a loose `.bb` shows the flat sheet |
 | Particle series | `particle/big_smoke anim` | no number = whole animation; `particle/big_smoke_4` = 1 frame |
 | Author's picture/GIF | `own/NAME` | (= `propia/NAME`) only names the USER gave you; req `.bookui` export (§14) |
 | 8 px icons | `icon_heart icon_check icon_cross icon_sword icon_boot icon_shield icon_star icon_map icon_chest icon_eye icon_lock icon_clock icon_pin icon_gold` | 8-10 px wide, 1 ln, inline w/ text |
 | Shortcuts | `totem` (32 px), `earth fire water wind` (32x32 paintings), `sunset sea pool courbet` (32x16), `craft_arrow` (20x18), `divider` | |
 
-Traps: all bottles (water, awkward, any brewed potion) = `potion`; there is NO `water_bottle`, `awkward_potion`...: tell them apart with `hover`. Gray textures need `tint=`: `block/oak_leaves block/vine block/short_grass block/fern block/lily_pad` (green), `block/redstone_dust_dot` (red). Fire, kelp, seagrass, sculk, lava already have color. `book` = ENCHANTED book, plain one = `item/book`. `enchanted_book` is 32 px w/o `size`. `fire`/`water` = paintings, not blocks -> `block/fire_0`, `water_bucket`. No mob pictures by id: use `X_spawn_egg`, heads (`creeper_head zombie_head skeleton_skull piglin_head dragon_head player_head`) or ask the user for a picture (`own/`).
+Traps: all bottles (water, awkward, any brewed potion) = `potion`; there is NO `water_bottle`, `awkward_potion`...: tell them apart with `hover`. Gray textures need `tint=`: `block/oak_leaves block/vine block/short_grass block/fern block/lily_pad` (green), `block/redstone_dust_dot` (red). Fire, kelp, seagrass, sculk, lava already have color. `book` = ENCHANTED book, plain one = `item/book`. `enchanted_book` is 32 px w/o `size`. `fire`/`water` = paintings, not blocks -> `block/fire_0`, `water_bucket`. No mob pictures by bare id (`creeper`): use `entity/..`, `X_spawn_egg`, heads (`creeper_head zombie_head skeleton_skull piglin_head dragon_head player_head`) or ask the user for a picture (`own/`).
 
 ### Attrs
 
@@ -284,7 +285,7 @@ Traps: all bottles (water, awkward, any brewed potion) = `potion`; there is NO `
 | `obf` | 8 px icons only: scrambles |
 
 Size -> ln (approx. width = height for items): 8->1, 16->2, 24->3, 32->4, 48->6, 64->8.
-Row of imgs: `[center][img=a][sp=6][img=b][sp=6][img=c][/center]`; sum of widths <= W. Reuse few sizes (each = pack bytes).
+A picture that does not fit in the rest of the line goes to the next one. Row of imgs: `[center][img=a][sp=6][img=b][sp=6][img=c][/center]`; sum of widths <= W. Reuse few sizes (each = pack bytes).
 
 ### More picture tags
 - `[pics gap=6 block=center rows=left hover=none]totem earth diamond*[/pics]`: auto-flow row(s), native sizes; `block`/`rows` = `left|center|right`; hover shows names unless `none`.

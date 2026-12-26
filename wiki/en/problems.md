@@ -6,7 +6,7 @@
 | The preview looks old after an update | **Preferences > Clear cache** |
 | My books are gone | They are kept in each browser. Private windows and cleaning tools erase them. Open your last `.bookui` |
 | In the game I see empty squares | The player does not have the resource pack. Run `/bookui pack` |
-| The pictures do not move | The normal book is still. Animations need Paper 1.21.7 or newer, and a player on 1.21.6 or newer |
+| The pictures do not move | The normal book is still. Animations need Spigot 1.21.6, Paper 1.21.7 or newer, and a player on 1.21.6 or newer |
 | The server says there is no such book | Check that the file is in `plugins/BookUI/books/` and run `/bookui reload` |
 | `python` is not recognised | Install Python, or try `python3 build.py` or `py build.py` |
 

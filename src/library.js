@@ -310,7 +310,7 @@ const Lib = {
       else if (top === 'environment') { cat = 'cielo'; group = /moon/.test(dir) ? 'Fases de la luna' : 'Sol, nubes y lluvia'; }
       else group = { font: 'Hojas de letras', trims: 'Adornos de armadura', palettes: 'Paletas', colormap: 'Mapas de color', misc: 'Varios', effect: 'Varios' }[top] || cap(top);
       if (!t) t = [cap(id.replace(/_/g, ' ')), ''];
-      const e = { en: t[1], strip, file: f };
+      const e = { en: t[1], strip, file: f, mob: Ent.of('minecraft:' + f) };
       put(`[img=${name}${strip ? ' anim' : ''}]`, name, t[0], cat, group, e);
       if (strip) put(`[img=${name} anim]`, name, t[0], 'animados', 'Texturas animadas del juego', e);
     }
@@ -325,12 +325,13 @@ const Lib = {
   },
   async paint(el, e) {
     const box = el.querySelector('.pic');
-    if (e.own || e.cube || e.strip && (e.file || e.series)) {
+    if (e.own || e.cube || e.mob || e.strip && (e.file || e.series)) {
       if (e.cube) for (const f of Inv.textures(e.cube)) await Fonts.texture(f + '.png');
       if (e.series) for (const f of Dyn.series(e.series)) await Fonts.texture(f + '.png');
-      const t = e.cube ? Dyn.tex(Inv.ID + e.cube) : e.series ? Dyn.tex(e.series) : await Fonts.texture(e.own ? `bookui:own/${e.id}.png` : `minecraft:${e.file}.png`);
+      if (e.mob) for (const p of Ent.recipes.get(e.mob.slice(Ent.ID.length))) await Fonts.texture(p.tex + '.png');
+      const t = e.mob ? Dyn.tex(e.mob) : e.cube ? Dyn.tex(Inv.ID + e.cube) : e.series ? Dyn.tex(e.series) : await Fonts.texture(e.own ? `bookui:own/${e.id}.png` : `minecraft:${e.file}.png`);
       if (!t) return;
-      const c = e.own ? { ...e.own, seq: e.own.seq } : Dyn.cell(e.cube ? Inv.ID + e.cube : e.series || 'minecraft:' + e.file, t.w, t.h);
+      const c = e.own ? { ...e.own, seq: e.own.seq } : Dyn.cell(e.mob ? e.mob : e.cube ? Inv.ID + e.cube : e.series || 'minecraft:' + e.file, t.w, t.h);
       const k = Math.min(1, 80 / Math.max(c.w, c.h)), cv = document.createElement('canvas');
       cv.width = Math.max(1, Math.round(c.w * k)); cv.height = Math.max(1, Math.round(c.h * k));
       if (Math.max(cv.width, cv.height) < 40) cv.style[cv.width >= cv.height ? 'width' : 'height'] = '40px';
@@ -477,7 +478,7 @@ const Lib = {
       try { await importFiles([await Biblioteca.file(e)], true); } catch (x) { toast(`Error al abrir la imagen: ${x.message}`); }
       return;
     }
-    if (e.file) {
+    if (e.file && !e.mob) {
       const t = await Fonts.texture(`minecraft:${e.file}.png`), c = t && Dyn.cell('minecraft:' + e.file, t.w, t.h);
       if (c && (c.w > 256 || c.h > 256)) {
         await importFiles([new File([await Fonts.client.bytes(`assets/minecraft/textures/${e.file}.png`)], e.id.replace(/^.*\//, '') + '.png', { type: 'image/png' })], true);
@@ -625,7 +626,7 @@ const Package = {
     for (const t of [...uses.textures].filter(x => x.startsWith('inventory/'))) for (const [p, o] of Inv.json(t.slice(10))) jsons.set(p, o);
     for (const [p, o] of jsons) files.push([`assets/minecraft/${p}`, new TextEncoder().encode(JSON.stringify(o))]);
     for (const t of [...uses.textures].filter(x => !x.startsWith('inventory/')).sort()) for (const p of [`assets/minecraft/textures/${t}`, `assets/minecraft/textures/${t}.mcmeta`]) {
-      const b = await Fonts.client.bytes(p);
+      const b = p.startsWith('assets/minecraft/textures/entity3d/') ? p.endsWith('.png') ? await Ent.png(t) : null : await Fonts.client.bytes(p);
       if (b) files.push([p, b]);
     }
     const enc = new TextEncoder();

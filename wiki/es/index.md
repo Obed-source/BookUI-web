@@ -1,6 +1,6 @@
 # Primeros pasos
 
-BookUI Editor crea libros interactivos de Minecraft en el navegador. En un servidor Paper los muestra el [plugin BookUI](https://github.com/Obed-source/BookUI).
+BookUI Editor crea libros interactivos de Minecraft en el navegador. En un servidor Spigot, Paper, Purpur o Folia los muestra el [plugin BookUI](https://github.com/Obed-source/BookUI).
 
 ![Un libro hecho con el editor](../images/editor.png)
 
@@ -23,7 +23,7 @@ Los libros se guardan en tu navegador mientras trabajas, en tu propio ordenador.
 
 | Edición | Página | Quién la ve |
 |---|---|---|
-| Dialog | Doble página, 128 px de ancho, 19 líneas, con animaciones | Paper 1.21.7 o más nuevo, y jugadores en 1.21.6 o más nuevo |
+| Dialog | Doble página, 128 px de ancho, 19 líneas, con animaciones | Spigot 1.21.6 o Paper 1.21.7 y más nuevos, y jugadores en 1.21.6 o más nuevo |
 | Libro | Una página, 114 px de ancho, 14 líneas, imágenes quietas | Los demás, desde la 1.20.6 |
 
 Cambia entre ellas con **Dialog** y **Libro** sobre la vista previa, y revisa las dos antes de exportar.

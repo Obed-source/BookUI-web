@@ -740,7 +740,7 @@ const Dyn = {
     }
     if (name.includes(':')) return this.exists(name) ? name : null;
     if (Inv.has(name)) return Inv.ID + name;                     // a block: as the inventory shows it
-    for (const p of name.includes('/') ? [name] : ['item/' + name, 'block/' + name]) if (this.exists('minecraft:' + p)) return 'minecraft:' + p;
+    for (const p of name.includes('/') ? [name] : ['item/' + name, 'block/' + name]) if (this.exists('minecraft:' + p)) return Ent.of('minecraft:' + p) || 'minecraft:' + p;
     if (this.series('minecraft:' + name)) return 'minecraft:' + name;
     const flat = Inv.flat(name);
     if (!flat || !this.exists(flat)) return null;
@@ -765,6 +765,11 @@ const Dyn = {
     if (id.startsWith(Inv.ID) && !Fonts.textures.has(k)) {
       const t = Inv.draw(id.slice(Inv.ID.length));
       if (t) Fonts.textures.set(k, t);
+      return t;
+    }
+    if (id.startsWith(Ent.ID) && !Fonts.textures.has(k)) {
+      const t = Ent.draw(id);
+      if (t !== undefined) Fonts.textures.set(k, t);
       return t;
     }
     const sr = Fonts.textures.has(k) ? null : this.series(id);
@@ -820,8 +825,8 @@ const Dyn = {
     if (!t) return null;
     const c = this.cell(id, t.w, t.h);
     if (c.w > 256 || c.h > 256) return null;                     // the client's font atlas pages are 256 px
-    // icons 8 px; items and blocks 16 px; everything else (interface, paintings, mobs...) its own size, if it fits
-    if (!size) size = /^(icon|head)_/.test(name) ? 8 : /^minecraft:(item|block|inventory)\//.test(id) ? 16 : this.natural(c.w, c.h);
+    // icons 8 px; items and blocks 16 px; mobs 48 px; everything else (interface, paintings...) its own size, if it fits
+    if (!size) size = /^(icon|head)_/.test(name) ? 8 : /^minecraft:(item|block|inventory)\//.test(id) ? 16 : id.startsWith(Ent.ID) ? 48 : this.natural(c.w, c.h);
     const ascent = ascentOf(size);
     if (mod === '*') {
       if (!id.startsWith('minecraft:') || c.w !== c.h) return null;

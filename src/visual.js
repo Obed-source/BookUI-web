@@ -306,7 +306,10 @@ function placeCaret(div, chars) {
     chars -= t.nodeValue.length;
   }
   const r = document.createRange();
-  if (last) r.setStart(last, Math.min(chars, last.nodeValue.length)); else r.setStart(div, 0);
+  // nothing can be typed inside an object: the caret goes to one of its sides
+  const chip = last && last.parentNode.closest('.chip');
+  if (chip) { if (chars > 0) r.setStartAfter(chip); else r.setStartBefore(chip); }
+  else if (last) r.setStart(last, Math.min(chars, last.nodeValue.length)); else r.setStart(div, 0);
   r.collapse(true);
   const s = getSelection(); s.removeAllRanges(); s.addRange(r);
   focusSheet();
@@ -327,7 +330,8 @@ function splitLine() {
   const isCom = div.classList.contains('com');
   const a = isCom ? before.toString() : bb(before), b = isCom ? after.toString() : bb(after);
   let next = b;
-  if (!isCom && !stripTags(b).replace(/\\\[/g, '[').trim()) {
+  // a line of pictures has no text, but it is not empty
+  if (!isCom && !stripTags(b).replace(/\\\[/g, '[').trim() && !after.cloneContents().querySelector('.chip')) {
     const o = outerTag(lineBb(div));
     next = o && (o.name === 'center' || o.name === 'right') ? `[${o.name}][/${o.name}]` : '';
   }
