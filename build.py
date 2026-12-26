@@ -194,7 +194,7 @@ def editor(jar, es, links, site, library):
         head = head.replace('{{' + k + '}}', v)
     # Google reads the first 2 MB of a page: the code goes before the textures
     page = head + data + '<script>\n"use strict";\n' + '\n'.join(js) + '\n</script>\n' + zips + '</body>\n</html>\n'
-    (OUT / 'index.html').write_text(page, encoding='utf-8', newline='\n')
+    (OUT / 'index.html').write_bytes((page).encode())
     print(f'index.html: {len(page.encode()) / 1e6:.1f} MB, {sum(n.endswith(".png") for n, _ in game)} textures of Minecraft {info["id"]}')
 
 
@@ -212,17 +212,16 @@ def build():
         shutil.copytree(library, OUT / 'biblioteca')
     editor(jar, es, links, site, library.is_dir())
     samples = [{'name': p.name, 'data': base64.b64encode(p.read_bytes()).decode()} for p in (ROOT / f'data/books/{n}.bookui' for n in ('technomagic', 'classes', 'server')) if p.exists()]
-    (OUT / 'muestras.js').write_text('window.BOOKUI_LIBROS=' + json.dumps(samples) + ';\n', encoding='utf-8', newline='\n')
+    (OUT / 'muestras.js').write_bytes(('window.BOOKUI_LIBROS=' + json.dumps(samples) + ';\n').encode())
     sys.path.insert(0, str(ROOT / 'wiki'))
     import wiki
     pages = wiki.build(OUT / 'wiki', site and site + 'wiki/')
     robots = 'User-agent: *\nAllow: /\n'
     if site:
         urls = ''.join(f'  <url><loc>{html.escape(u)}</loc></url>\n' for u in [site, *(site + 'wiki/' + p for p in pages)])
-        (OUT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n',
-                                         encoding='utf-8', newline='\n')
+        (OUT / 'sitemap.xml').write_bytes(('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n').encode())
         robots += f'\nSitemap: {site}sitemap.xml\n'
-    (OUT / 'robots.txt').write_text(robots, encoding='utf-8', newline='\n')
+    (OUT / 'robots.txt').write_bytes((robots).encode())
     big = [p.name for p in OUT.rglob('*') if p.is_file() and p.stat().st_size > 25 << 20]
     if big:
         print('Cloudflare Pages does not take files over 25 MB:', ', '.join(big))

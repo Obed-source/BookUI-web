@@ -112,7 +112,7 @@ def build(out, site=''):
                 'STEPS': ''.join(f'<a class="{k}" href="{q}.html"><small>{words[k]}</small>{html.escape(titles[q])}</a>' for k, q in steps),
                 'EDIT': f'<a href="{conf["source"]}/{lang}/{p}.md">{words["edit"]}</a>'}
             page = re.sub(r'\{\{([A-Z]+)\}\}', lambda m: fill[m[1]], template)
-            (out / lang / f'{p}.html').write_text(page, encoding='utf-8', newline='\n')
+            (out / lang / f'{p}.html').write_bytes((page).encode())
             done.append(f'{lang}/{p}.html')
     return done
 
@@ -123,8 +123,8 @@ if __name__ == '__main__':
     made = build(ROOT / 'dist', address)
     robots = 'User-agent: *\nAllow: /\n'
     if address:
-        (ROOT / 'dist/sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                               + ''.join(f'  <url><loc>{address}{p}</loc></url>\n' for p in made) + '</urlset>\n', encoding='utf-8', newline='\n')
+        (ROOT / 'dist/sitemap.xml').write_bytes(('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                               + ''.join(f'  <url><loc>{address}{p}</loc></url>\n' for p in made) + '</urlset>\n').encode())
         robots += f'\nSitemap: {address}sitemap.xml\n'
-    (ROOT / 'dist/robots.txt').write_text(robots, encoding='utf-8', newline='\n')
+    (ROOT / 'dist/robots.txt').write_bytes((robots).encode())
     print(f'{len(made)} pages in {ROOT / "dist"}')
