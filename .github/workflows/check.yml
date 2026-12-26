@@ -1,0 +1,29 @@
+# Builds the site as Vercel and Cloudflare Pages do. Nothing is published: it would carry the textures of Minecraft.
+name: Check
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.9'
+      - run: python3 build.py
+      - name: The site is complete
+        run: |
+          test -z "$(find dist -size +25M)"
+          grep -q 'id="zipGame"' dist/index.html
+          test -f dist/wiki/en/index.html -a -f dist/wiki/es/index.html -a -f dist/_headers
+          for f in src/*.js; do node --check "$f"; done

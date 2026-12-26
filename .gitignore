@@ -1,0 +1,9 @@
+dist/
+.cache/
+biblioteca/
+__pycache__/
+.vercel/
+.wrangler/
+.env*
+.idea/
+.vscode/

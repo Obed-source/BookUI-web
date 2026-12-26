@@ -1,0 +1,387 @@
+# Game textures by path (Minecraft 26.4): 3978
+
+Use: `[img=DIR/NAME]`, e.g. `[img=painting/earth]`, `[img=gui/sprites/hud/heart/full]`. DIR = the `##` header.
+`NAME:WxH` = drawn px w/o size= (omitted when ~16x16). `~N` = N frames, moves with `anim`. Lines used = ceil(H/9).
+Glint `*` only on square textures. Search: `grep -n 'word' textures.md`.
+
+# Particle series - no number, `anim` to play
+`[img=particle/NAME anim size=16]`: big_smoke~12 bubble_pop:11x16~5 cherry:8x8~4 effect:8x8~8 explosion:19x32~16 freezing:7x8~6 generic:8x8~8 geyser_base~8 geyser_plume~8 geyser_poof~8 glitter:8x8~8 goldheart:6x8~3 gust:20x32~12 leaf:8x8~4 noxious_gas~8 orange_poplar:8x8~4 pale_oak:8x8~4 red_poplar:8x8~4 sculk_charge:10x16~7 sculk_charge_pop~4 sculk_soul:11x16~11 small_gust:5x8~7 sonic_boom:25x32~16 soul:11x16~11 spark:8x8~8 spell:8x8~8 splash:5x8~4 sweep:31x32~8 trial_spawner_detection:4x8~5 trial_spawner_detection_ominous:4x8~5 yellow_poplar:8x8~4
+White/gray, need `tint=`: effect explosion generic glitter leaf spark spell sweep
+
+# mob_effect/ - Status effect icons
+## mob_effect/
+absorption:18x18 bad_omen:17x18 blindness:17x18 breath_of_the_nautilus:18x18 conduit_power:16x18 darkness:17x18 dolphins_grace:18x18 fire_resistance:16x18 freezing:18x18 glowing:17x18 haste:18x18 health_boost:18x18 hero_of_the_village:17x18 hunger:15x18 infested:18x18 instant_damage:14x18 instant_health:14x18 invisibility:15x18 jump_boost:15x18 levitation:17x18 luck:17x18 mining_fatigue:17x18 nausea:14x18 night_vision:17x18 oozing:17x18 poison:17x18 raid_omen:18x18 regeneration:17x18 resistance:16x18 saturation:17x18 slow_falling:16x18 slowness:17x18 speed:17x18 strength:17x18 trial_omen:17x18 unluck:17x18 water_breathing:16x18 weakness:16x18 weaving:18x18 wind_charged:18x18 wither:17x18
+
+# painting/ - Paintings. Native size, 16 px per block
+## painting/
+alban aztec aztec2 back backyard:48x64 baroque:32x32 bomb bouquet:48x48 burning_skull:64x64 bust:32x32 cavebird:48x48 changing:64x32 cotan:48x48 courbet:32x16 creebet:32x16 dennis:48x48 donkey_kong:64x48 earth:32x32 endboss:48x48 fern:48x48 fighters:64x32 finding:64x32 fire:32x32 graham:16x32 humble:32x32 kebab lowmist:64x32 match:32x32 meditative orb:64x64 owlemons:48x48 passage:64x32 pigscene:64x64 plant pointer:64x64 pond:48x64 pool:32x16 prairie_ride:16x32 sea:32x16 skeleton:64x48 skull_and_roses:32x32 stage:32x32 sunflowers:48x48 sunset:32x16 tides:48x48 unpacked:64x64 void:32x32 wanderer:16x32 wasteland water:32x32 wind:32x32 wither:32x32
+
+# gui/ - Interface sprites (HUD, buttons, containers, icons)
+## gui/
+footer_separator:128x8 header_separator:128x8 inworld_footer_separator:128x8 inworld_header_separator:128x8 inworld_menu_background inworld_menu_list_background menu_background menu_list_background recipe_book:37x64 tab_header_background:0x16
+## gui/advancements/
+window:63x64
+## gui/advancements/backgrounds/
+adventure end husbandry nether stone
+## gui/container/
+anvil:44x64 beacon:58x64 blast_furnace:44x64 brewing_stand:44x64 cartography_table:44x64 crafter:44x64 crafting_table:44x64 dispenser:44x64 enchanting_table:44x64 furnace:44x64 gamemode_switcher:63x64 generic_54:44x64 grindstone:44x64 hopper:44x64 horse:44x64 inventory:44x64 loom:44x64 nautilus:44x64 shulker_box:44x64 smithing:44x64 smoker:44x64 stonecutter:44x64
+## gui/container/creative_inventory/
+tab_inventory:49x64 tab_item_search:49x64 tab_items:49x64
+## gui/hanging_signs/
+acacia bamboo birch cherry crimson dark_oak jungle mangrove oak pale_oak poplar spruce warped
+## gui/presets/
+isles:64x64
+## gui/realms/
+adventure:64x64 empty_frame experience:64x64 friends:62x36 inspiration:64x64 minigames:56x36 new_world:64x64 no_realms:77x49 private_server:59x36 snapshot_realms:81x49 survival_spawn:64x64 upload:64x64
+## gui/signs/
+acacia:24x26 bamboo:24x26 birch:24x26 cherry:24x26 crimson:24x26 dark_oak:24x26 jungle:24x26 mangrove:24x26 oak:24x26 pale_oak:24x26 poplar:24x26 spruce:24x26 warped:24x26
+## gui/sprites/advancements/
+box_obtained:100x13 box_unobtained:100x13 challenge_frame_obtained:26x26 challenge_frame_unobtained:26x26 goal_frame_obtained:24x26 goal_frame_unobtained:24x26 tab_above_left:28x32 tab_above_left_selected:28x32 tab_above_middle:28x32 tab_above_middle_selected:28x32 tab_above_right:28x32 tab_above_right_selected:28x32 tab_below_left:28x32 tab_below_left_selected:28x32 tab_below_middle:28x32 tab_below_middle_selected:28x32 tab_below_right:28x32 tab_below_right_selected:28x32 tab_left_bottom:29x28 tab_left_bottom_selected:32x28 tab_left_middle:29x28 tab_left_middle_selected:32x28 tab_left_top:29x28 tab_left_top_selected:32x28 tab_right_bottom:28x28 tab_right_bottom_selected:32x28 tab_right_middle:28x28 tab_right_middle_selected:32x28 tab_right_top:28x28 tab_right_top_selected:32x28 task_frame_obtained:25x26 task_frame_unobtained:25x26 title_box:100x13
+## gui/sprites/boss_bar/
+blue_background:291x8 blue_progress:291x8 green_background:291x8 green_progress:291x8 notched_10_background:290x8 notched_10_progress:290x8 notched_12_background:290x8 notched_12_progress:290x8 notched_20_background:290x8 notched_20_progress:290x8 notched_6_background:290x8 notched_6_progress:290x8 pink_background:291x8 pink_progress:291x8 purple_background:291x8 purple_progress:291x8 red_background:291x8 red_progress:291x8 white_background:291x8 white_progress:291x8 yellow_background:291x8 yellow_progress:291x8
+## gui/sprites/container/
+slot:18x18 slot_highlight_back:20x24 slot_highlight_front:20x24
+## gui/sprites/container/anvil/
+error:28x21 text_field:103x15 text_field_disabled:103x15
+## gui/sprites/container/beacon/
+button:22x22 button_disabled:22x22 button_highlighted:22x22 button_selected:22x22 cancel:15x18 confirm:15x18
+## gui/sprites/container/blast_furnace/
+burn_progress:24x16 lit_progress:14x14
+## gui/sprites/container/brewing_stand/
+brew_progress:9x28 bubbles:12x29 fuel_length:36x8
+## gui/sprites/container/bundle/
+bundle_progressbar_border:12x12 bundle_progressbar_fill:8x8 bundle_progressbar_full:8x8 slot_background:21x24 slot_highlight_back:21x24 slot_highlight_front:21x24
+## gui/sprites/container/cartography_table/
+duplicated_map:48x64 error:28x21 locked:10x14 map:64x64 scaled_map:64x64
+## gui/sprites/container/crafter/
+disabled_slot:18x18 powered_redstone unpowered_redstone
+## gui/sprites/container/creative_inventory/
+scroller:12x15 scroller_disabled:12x15 tab_bottom_selected_1:26x32 tab_bottom_selected_2:26x32 tab_bottom_selected_3:26x32 tab_bottom_selected_4:26x32 tab_bottom_selected_5:26x32 tab_bottom_selected_6:26x32 tab_bottom_selected_7:26x32 tab_bottom_unselected_1:26x32 tab_bottom_unselected_2:26x32 tab_bottom_unselected_3:26x32 tab_bottom_unselected_4:26x32 tab_bottom_unselected_5:26x32 tab_bottom_unselected_6:26x32 tab_bottom_unselected_7:26x32 tab_top_selected_1:26x32 tab_top_selected_2:26x32 tab_top_selected_3:26x32 tab_top_selected_4:26x32 tab_top_selected_5:26x32 tab_top_selected_6:26x32 tab_top_selected_7:26x32 tab_top_unselected_1:26x32 tab_top_unselected_2:26x32 tab_top_unselected_3:26x32 tab_top_unselected_4:26x32 tab_top_unselected_5:26x32 tab_top_unselected_6:26x32 tab_top_unselected_7:26x32
+## gui/sprites/container/enchanting_table/
+enchantment_slot:102x18 enchantment_slot_disabled:102x18 enchantment_slot_highlighted:102x18 level_1 level_1_disabled level_2 level_2_disabled level_3 level_3_disabled
+## gui/sprites/container/furnace/
+burn_progress:24x16 lit_progress:14x14
+## gui/sprites/container/grindstone/
+error:28x21
+## gui/sprites/container/horse/
+chest_slots:90x54
+## gui/sprites/container/inventory/
+effect_background:32x32 effect_background_ambient:32x32
+## gui/sprites/container/loom/
+error:0x26 pattern:14x14 pattern_highlighted:14x14 pattern_selected:14x14 scroller:12x15 scroller_disabled:12x15
+## gui/sprites/container/slot/
+amethyst_shard axe banner:11x16 banner_pattern boots brewing_fuel chestplate diamond dye emerald helmet hoe horse_armor ingot lapis_lazuli leggings llama_armor nautilus_armor nautilus_armor_inventory pickaxe potion quartz redstone_dust saddle shield shovel smithing_template_armor_trim smithing_template_netherite_upgrade spear sword
+## gui/sprites/container/smithing/
+error:28x21
+## gui/sprites/container/smoker/
+burn_progress:24x16 lit_progress:14x14
+## gui/sprites/container/stonecutter/
+recipe:16x18 recipe_highlighted:16x18 recipe_selected:16x18 scroller:12x15 scroller_disabled:12x15
+## gui/sprites/container/villager/
+discount_strikethrough:36x8 experience_bar_background:163x8 experience_bar_current:163x8 experience_bar_result:163x8 out_of_stock:28x21 scroller:6x27 scroller_disabled:6x27 trade_arrow:10x9 trade_arrow_out_of_stock:10x9
+## gui/sprites/dialog/
+warning_button:20x20 warning_button_disabled:20x20 warning_button_highlighted:20x20
+## gui/sprites/friends/
+accept:16x18 accept_highlighted:16x18 background:97x14 background_dark:97x14 background_light cancel friends illustrations_00:95x38 list_separator_top:128x8 presence_all presence_limited presence_none profile profile_highlighted reject:16x18 reject_highlighted:16x18 send_request:14x15 sort_alphabetical sort_presence tab:100x10 tab_focused:100x10 tab_highlighted:100x10 tab_selected:100x10 toast_background:100x20
+## gui/sprites/gamemode_switcher/
+selection:26x26 slot:26x26
+## gui/sprites/hud/
+air:9x9 air_bursting:9x9 air_empty:7x9 armor_empty:9x9 armor_full:9x9 armor_half:9x9 crosshair:12x15 crosshair_attack_indicator_background:32x8 crosshair_attack_indicator_full crosshair_attack_indicator_progress:32x8 effect_background:24x24 effect_background_ambient:24x24 experience_bar_background:291x8 experience_bar_progress:291x8 food_empty:9x9 food_empty_hunger:9x9 food_full:8x9 food_full_hunger:8x9 food_half:8x9 food_half_hunger:8x9 hotbar:99x12 hotbar_attack_indicator_background:18x18 hotbar_attack_indicator_progress:18x18 hotbar_offhand_left:22x24 hotbar_offhand_right:29x24 hotbar_selection:24x23 jump_bar_background:291x8 jump_bar_cooldown:291x8 jump_bar_progress:291x8 locator_bar_arrow_down:11x8~2 locator_bar_arrow_up:11x8~2 locator_bar_background:19x8
+## gui/sprites/hud/heart/
+absorbing_full:8x9 absorbing_full_blinking:8x9 absorbing_half:5x9 absorbing_half_blinking:5x9 absorbing_hardcore_full:8x9 absorbing_hardcore_full_blinking:8x9 absorbing_hardcore_half:5x9 absorbing_hardcore_half_blinking:5x9 container:9x9 container_blinking:9x9 container_hardcore:9x9 container_hardcore_blinking:9x9 frozen_full:8x9 frozen_full_blinking:8x9 frozen_half:5x9 frozen_half_blinking:5x9 frozen_hardcore_full:8x9 frozen_hardcore_full_blinking:8x9 frozen_hardcore_half:5x9 frozen_hardcore_half_blinking:5x9 full:8x9 full_blinking:8x9 half:5x9 half_blinking:5x9 hardcore_full:8x9 hardcore_full_blinking:8x9 hardcore_half:5x9 hardcore_half_blinking:5x9 poisoned_full:8x9 poisoned_full_blinking:8x9 poisoned_half:5x9 poisoned_half_blinking:5x9 poisoned_hardcore_full:8x9 poisoned_hardcore_full_blinking:8x9 poisoned_hardcore_half:5x9 poisoned_hardcore_half_blinking:5x9 vehicle_container:9x9 vehicle_full:8x9 vehicle_half:8x9 withered_full:8x9 withered_full_blinking:8x9 withered_half:5x9 withered_half_blinking:5x9 withered_hardcore_full:8x9 withered_hardcore_full_blinking:8x9 withered_hardcore_half:5x9 withered_hardcore_half_blinking:5x9
+## gui/sprites/hud/locator_bar_dot/
+bowtie:9x9 default_0:8x9 default_1:8x9 default_2:7x9 default_3:6x9
+## gui/sprites/icon/
+accessibility:15x15 chat_modified:9x9 checkmark:9x8 draft_report:15x15 info:20x20 invite:14x14 language:14x15 link:13x15 link_highlighted:13x15 music_notes~8 new_realm:35x20 news:14x14 ping_1:10x8 ping_2:10x8 ping_3:10x8 ping_4:10x8 ping_5:10x8 ping_unknown:10x8 search:12x12 trial_available:8x8~6 unseen_notification:10x10 video_link:13x15 video_link_highlighted:13x15
+## gui/sprites/notification/
+1:8x8 2:8x8 3:8x8 4:8x8 5:8x8 more:8x8
+## gui/sprites/pause_menu/
+bug:13x13 feedback:16x20 other_players
+## gui/sprites/pending_invite/
+accept:16x18 accept_highlighted:16x18 reject:16x18 reject_highlighted:16x18
+## gui/sprites/player_list/
+make_operator:9x8 remove_operator:9x8 remove_player:9x8
+## gui/sprites/popup/
+background:97x14
+## gui/sprites/realm_status/
+closed:10x28 expired:10x28 expires_soon:10x28~2 open:10x28
+## gui/sprites/recipe_book/
+button:20x18 button_highlighted:20x18 crafting_overlay:24x24 crafting_overlay_disabled:24x24 crafting_overlay_disabled_highlighted:24x24 crafting_overlay_highlighted:24x24 filter_disabled:26x16 filter_disabled_highlighted:26x16 filter_enabled:26x16 filter_enabled_highlighted:26x16 furnace_filter_disabled:26x16 furnace_filter_disabled_highlighted:26x16 furnace_filter_enabled:26x16 furnace_filter_enabled_highlighted:26x16 furnace_overlay:24x24 furnace_overlay_disabled:24x24 furnace_overlay_disabled_highlighted:24x24 furnace_overlay_highlighted:24x24 overlay_recipe:32x32 page_backward:12x17 page_backward_highlighted:12x17 page_forward:11x17 page_forward_highlighted:11x17 slot_craftable:25x25 slot_highlight_back:22x25 slot_highlight_front:22x25 slot_many_craftable:25x25 slot_many_uncraftable:25x25 slot_uncraftable:25x25 tab:30x27 tab_selected:35x27
+## gui/sprites/server_list/
+incompatible:10x8 join:30x32 join_highlighted:30x32 move_down:14x32 move_down_highlighted:14x32 move_up:14x32 move_up_highlighted:14x32 ping_1:10x8 ping_2:10x8 ping_3:10x8 ping_4:10x8 ping_5:10x8 pinging_1:10x8 pinging_2:10x8 pinging_3:10x8 pinging_4:10x8 pinging_5:10x8 unreachable:10x8
+## gui/sprites/social_interactions/
+background:97x14 mute_button:20x20 mute_button_highlighted:20x20 report_button:20x20 report_button_disabled:20x20 report_button_highlighted:20x20 unmute_button:20x20 unmute_button_highlighted:20x20
+## gui/sprites/spectator/
+close scroll_left:8x16 scroll_right teleport_to_player teleport_to_team
+## gui/sprites/statistics/
+block_mined:16x18 header:18x18 item_broken:17x18 item_crafted:15x18 item_dropped:16x18 item_picked_up:16x18 item_used:16x18 sort_down:15x18 sort_up:15x18
+## gui/sprites/toast/
+advancement:100x20 mouse:14x20 movement_keys:20x20 now_playing:100x20 recipe:100x20 recipe_book:18x20 right_click:14x20 system:100x40 tree:17x20 tutorial:100x20 wooden_planks:18x20
+## gui/sprites/tooltip/
+background:59x64 frame:58x64
+## gui/sprites/transferable_list/
+move_down:29x32 move_down_highlighted:29x32 move_up:29x32 move_up_highlighted:29x32 select:24x32 select_highlighted:24x32 unselect:16x32 unselect_highlighted:16x32
+## gui/sprites/widget/
+button:100x10 button_disabled:100x10 button_highlighted:100x10 checkbox:20x20 checkbox_highlighted:20x20 checkbox_selected:20x20 checkbox_selected_highlighted:20x20 cross_button:14x14 cross_button_highlighted:14x14 loading:20x8~3 locked_button:20x20 locked_button_disabled:20x20 locked_button_highlighted:20x20 page_backward:44x26 page_backward_highlighted:44x26 page_forward:46x26 page_forward_highlighted:46x26 preedit:100x10 realms_button:100x10 realms_button_disabled:100x10 realms_button_highlighted:100x10 scroller:6x32 scroller_background:6x32 slider:100x10 slider_handle:8x20 slider_handle_highlighted:8x20 slider_highlighted:100x10 slot_frame:64x64 tab:98x18 tab_highlighted:98x18 tab_selected:98x18 tab_selected_highlighted:98x18 text_field:100x10 text_field_highlighted:100x10 unlocked_button:20x20 unlocked_button_disabled:20x20 unlocked_button_highlighted:20x20
+## gui/sprites/world_list/
+error:12x32 error_highlighted:12x32 join:24x32 join_highlighted:24x32 marked_join:30x32 marked_join_highlighted:30x32 warning:12x32 warning_highlighted:12x32
+## gui/title/background/
+panorama_0:8x8 panorama_1:8x8 panorama_2:8x8 panorama_3:8x8 panorama_4:8x8 panorama_5:8x8 panorama_overlay:0x8
+
+# particle/ - Single particle frames. Whole series -> see top
+## particle/
+angry:8x8 big_smoke_0 big_smoke_1 big_smoke_10:10x16 big_smoke_11:10x16 big_smoke_2 big_smoke_3 big_smoke_4 big_smoke_5 big_smoke_6 big_smoke_7 big_smoke_8 big_smoke_9:11x16 bubble:8x8 bubble_pop_0:11x16 bubble_pop_1 bubble_pop_2 bubble_pop_3 bubble_pop_4 bubble_white:8x8 cherry_0:8x8 cherry_1:8x8 cherry_10:8x8 cherry_11:8x8 cherry_2:8x8 cherry_3:8x8 cherry_4:8x8 cherry_5:8x8 cherry_6:8x8 cherry_7:8x8 cherry_8:8x8 cherry_9:8x8 copper_fire_flame:6x8 critical_hit:7x8 damage:7x8 drip_fall:5x8 drip_hang:5x8 drip_land:6x8 effect_0:6x8 effect_1:6x8 effect_2:7x8 effect_3:6x8 effect_4:8x8 effect_5:8x8 effect_6:7x8 effect_7:8x8 enchanted_hit:7x8 explosion_0:19x32 explosion_1:20x32 explosion_10:29x32 explosion_11:30x32 explosion_12:31x32 explosion_13:32x32 explosion_14:32x32 explosion_15:32x32 explosion_2:21x32 explosion_3:22x32 explosion_4:23x32 explosion_5:24x32 explosion_6:25x32 explosion_7:26x32 explosion_8:27x32 explosion_9:28x32 firefly:1x8 flame:6x8 flash:32x32 freezing_0:7x8 freezing_1:7x8 freezing_2:6x8 freezing_3:5x8 freezing_4:5x8 freezing_5:4x8 generic_0:5x8 generic_1:5x8 generic_2:6x8 generic_3:6x8 generic_4:7x8 generic_5:7x8 generic_6:8x8 generic_7:8x8 geyser_base_01 geyser_base_02 geyser_base_03 geyser_base_04 geyser_base_05 geyser_base_06 geyser_base_07 geyser_base_08 geyser_plume_01 geyser_plume_02 geyser_plume_03 geyser_plume_04 geyser_plume_05 geyser_plume_06 geyser_plume_07 geyser_plume_08 geyser_poof_01 geyser_poof_02 geyser_poof_03 geyser_poof_04 geyser_poof_05 geyser_poof_06 geyser_poof_07 geyser_poof_08:10x16 glint:7x8 glitter_0:5x8 glitter_1:6x8 glitter_2:6x8 glitter_3:7x8 glitter_4:7x8 glitter_5:8x8 glitter_6:7x8 glitter_7:8x8 glow:7x8 goldheart_0:6x8 goldheart_1:7x8 goldheart_2:9x8 gust_0:20x32 gust_1:28x32 gust_10:30x32 gust_11:29x32 gust_2:30x32 gust_3:29x32 gust_4:20x32 gust_5:22x32 gust_6:24x32 gust_7:26x32 gust_8:28x32 gust_9:30x32 heart:8x8 infested:6x8 lava:6x8 leaf_0:8x8 leaf_1:8x8 leaf_10:8x8 leaf_11:8x8 leaf_2:8x8 leaf_3:8x8 leaf_4:8x8 leaf_5:8x8 leaf_6:8x8 leaf_7:8x8 leaf_8:8x8 leaf_9:8x8 nautilus:7x8 note:7x8 noxious_gas_01 noxious_gas_02 noxious_gas_03 noxious_gas_04 noxious_gas_05 noxious_gas_06 noxious_gas_07 noxious_gas_08:11x16 ominous_spawning:9x16 orange_poplar_1:8x8 orange_poplar_2:8x8 orange_poplar_3:8x8 orange_poplar_4:8x8 pale_oak_0:8x8 pale_oak_1:8x8 pale_oak_10:8x8 pale_oak_11:8x8 pale_oak_2:8x8 pale_oak_3:8x8 pale_oak_4:8x8 pale_oak_5:8x8 pale_oak_6:8x8 pale_oak_7:8x8 pale_oak_8:8x8 pale_oak_9:8x8 raid_omen:8x8 red_poplar_1:8x8 red_poplar_2:8x8 red_poplar_3:8x8 red_poplar_4:8x8 sculk_charge_0:10x16 sculk_charge_1:10x16 sculk_charge_2:10x16 sculk_charge_3 sculk_charge_4:11x16 sculk_charge_5:10x16 sculk_charge_6:10x16 sculk_charge_pop_0 sculk_charge_pop_1 sculk_charge_pop_2 sculk_charge_pop_3 sculk_soul_0:11x16 sculk_soul_1:11x16 sculk_soul_10:9x16 sculk_soul_2:11x16 sculk_soul_3 sculk_soul_4 sculk_soul_5 sculk_soul_6 sculk_soul_7:11x16 sculk_soul_8:10x16 sculk_soul_9:10x16 sga_a:5x8 sga_b:5x8 sga_c:2x8 sga_d:5x8 sga_e:5x8 sga_f:5x8 sga_g:3x8 sga_h:5x8 sga_i:1x8 sga_j:1x8 sga_k:5x8 sga_l:3x8 sga_m:5x8 sga_n:4x8 sga_o:4x8 sga_p:3x8 sga_q:5x8 sga_r:4x8 sga_s:2x8 sga_t:5x8 sga_u:5x8 sga_v:5x8 sga_w:5x8 sga_x:5x8 sga_y:3x8 sga_z:5x8 shriek:13x13 small_gust_0:5x8 small_gust_1:5x8 small_gust_2:5x8 small_gust_3:6x8 small_gust_4:8x8 small_gust_5:7x8 small_gust_6:5x8 sonic_boom_0:25x32 sonic_boom_1:24x32 sonic_boom_10:32x32 sonic_boom_11:30x32 sonic_boom_12:31x32 sonic_boom_13:32x32 sonic_boom_14:31x32 sonic_boom_15:31x32 sonic_boom_2:22x32 sonic_boom_3:20x32 sonic_boom_4:21x32 sonic_boom_5:19x32 sonic_boom_6:17x32 sonic_boom_7:17x32 sonic_boom_8:26x32 sonic_boom_9:30x32 soul_0:11x16 soul_1:11x16 soul_10:9x16 soul_2:11x16 soul_3 soul_4 soul_5 soul_6 soul_7:11x16 soul_8:10x16 soul_9:10x16 soul_fire_flame:6x8 spark_0:6x8 spark_1:6x8 spark_2:7x8 spark_3:7x8 spark_4:8x8 spark_5:8x8 spark_6:8x8 spark_7:8x8 spell_0:6x8 spell_1:6x8 spell_2:7x8 spell_3:7x8 spell_4:8x8 spell_5:8x8 spell_6:8x8 spell_7:8x8 splash_0:5x8 splash_1:5x8 splash_2:5x8 splash_3:3x8 sulfur_cube_goo sweep_0:31x32 sweep_1:31x32 sweep_2:31x32 sweep_3:31x32 sweep_4:27x32 sweep_5:24x32 sweep_6:16x32 sweep_7:8x32 trial_omen:8x8 trial_spawner_detection_0:4x8 trial_spawner_detection_1:4x8 trial_spawner_detection_2:4x8 trial_spawner_detection_3:4x8 trial_spawner_detection_4:4x8 trial_spawner_detection_ominous_0:4x8 trial_spawner_detection_ominous_1:4x8 trial_spawner_detection_ominous_2:4x8 trial_spawner_detection_ominous_3:4x8 trial_spawner_detection_ominous_4:4x8 vault_connection:5x8 vibration:18x18~7 yellow_poplar_1:8x8 yellow_poplar_2:8x8 yellow_poplar_3:8x8 yellow_poplar_4:8x8
+
+# map/ - Map markers
+## map/
+map_background:64x64 map_background_checkerboard:64x64
+## map/decorations/
+abandoned_camp:8x8 ancient_city:8x8 black_banner:7x8 blue_banner:7x8 blue_marker:7x8 brown_banner:7x8 cyan_banner:7x8 desert_pyramid:8x8 desert_village:8x8 frame:7x8 gray_banner:7x8 green_banner:7x8 jungle_temple:8x8 light_blue_banner:7x8 light_gray_banner:7x8 lime_banner:7x8 magenta_banner:7x8 mineshaft:8x8 ocean_monument:8x8 orange_banner:7x8 pink_banner:7x8 plains_village:8x8 player:7x8 player_off_limits:7x8 player_off_map:7x8 purple_banner:7x8 red_banner:7x8 red_marker:7x8 red_x:8x8 savanna_village:8x8 snowy_village:8x8 swamp_hut:8x8 taiga_village:8x8 target_point:8x8 target_x:8x8 trial_chambers:7x8 warm_ocean_ruins:8x8 white_banner:7x8 woodland_mansion:8x8 yellow_banner:7x8
+
+# environment/ - Sky
+## environment/
+clouds:64x64 end_sky:64x64 rain:16x64 snow:16x64
+## environment/celestial/
+end_flash:64x64 sun:32x32
+## environment/celestial/moon/
+first_quarter:32x32 full_moon:32x32 new_moon:32x32 third_quarter:32x32 waning_crescent:32x32 waning_gibbous:32x32 waxing_crescent:32x32 waxing_gibbous:32x32
+
+# item/ - Item textures that are not ids (frames, overlays, variants)
+## item/
+amethyst_shard black_bundle_open_back black_bundle_open_front blaze_rod blue_bundle_open_back blue_bundle_open_front book bow bow_pulling_0 bow_pulling_1 bow_pulling_2 brown_bundle_open_back brown_bundle_open_front bundle_open_back bundle_open_front clock_00 clock_01 clock_02 clock_03 clock_04 clock_05 clock_06 clock_07 clock_08 clock_09 clock_10 clock_11 clock_12 clock_13 clock_14 clock_15 clock_16 clock_17 clock_18 clock_19 clock_20 clock_21 clock_22 clock_23 clock_24 clock_25 clock_26 clock_27 clock_28 clock_29 clock_30 clock_31 clock_32 clock_33 clock_34 clock_35 clock_36 clock_37 clock_38 clock_39 clock_40 clock_41 clock_42 clock_43 clock_44 clock_45 clock_46 clock_47 clock_48 clock_49 clock_50 clock_51 clock_52 clock_53 clock_54 clock_55 clock_56 clock_57 clock_58 clock_59 clock_60 clock_61 clock_62 clock_63 compass_00 compass_01 compass_02 compass_03 compass_04 compass_05 compass_06 compass_07 compass_08 compass_09 compass_10 compass_11 compass_12 compass_13 compass_14 compass_15 compass_16 compass_17 compass_18 compass_19 compass_20 compass_21 compass_22 compass_23 compass_24 compass_25 compass_26 compass_27 compass_28 compass_29 compass_30 compass_31 copper_spear_in_hand crossbow_arrow crossbow_firework crossbow_pulling_0 crossbow_pulling_1 crossbow_pulling_2 crossbow_standby cyan_bundle_open_back cyan_bundle_open_front diamond_spear_in_hand diamond_sword elytra_broken enchanted_book firework_star_overlay fishing_rod_cast golden_spear_in_hand gray_bundle_open_back gray_bundle_open_front green_bundle_open_back green_bundle_open_front heart_of_the_sea iron_spear_in_hand leather_boots_overlay leather_chestplate_overlay:0x16 leather_helmet_overlay:10x16 leather_horse_armor_overlay leather_leggings_overlay light_00 light_01 light_02 light_03 light_04 light_05 light_06 light_07 light_08 light_09 light_10 light_11 light_12 light_13 light_14 light_15 light_blue_bundle_open_back light_blue_bundle_open_front light_gray_bundle_open_back light_gray_bundle_open_front lime_bundle_open_back lime_bundle_open_front magenta_bundle_open_back magenta_bundle_open_front nether_star netherite_spear_in_hand orange_bundle_open_back orange_bundle_open_front pink_bundle_open_back pink_bundle_open_front potion_overlay purple_bundle_open_back purple_bundle_open_front recovery_compass_00 recovery_compass_01 recovery_compass_02 recovery_compass_03 recovery_compass_04 recovery_compass_05 recovery_compass_06 recovery_compass_07 recovery_compass_08 recovery_compass_09 recovery_compass_10 recovery_compass_11 recovery_compass_12 recovery_compass_13 recovery_compass_14 recovery_compass_15 recovery_compass_16 recovery_compass_17 recovery_compass_18 recovery_compass_19 recovery_compass_20 recovery_compass_21 recovery_compass_22 recovery_compass_23 recovery_compass_24 recovery_compass_25 recovery_compass_26 recovery_compass_27 recovery_compass_28 recovery_compass_29 recovery_compass_30 recovery_compass_31 red_bundle_open_back red_bundle_open_front spyglass_model:2x16 stone_spear_in_hand tipped_arrow_base tipped_arrow_head white_bundle_open_back white_bundle_open_front wolf_armor_overlay wooden_spear_in_hand yellow_bundle_open_back yellow_bundle_open_front
+
+# block/ - Flat block faces
+## block/
+acacia_door_bottom acacia_door_top acacia_hanging_sign acacia_leaves acacia_log acacia_log_top acacia_planks acacia_sapling acacia_shelf acacia_sign acacia_trapdoor activator_rail activator_rail_on allium:11x16 amethyst_block amethyst_cluster ancient_debris_side ancient_debris_top andesite anvil anvil_top attached_melon_stem:9x16 attached_pumpkin_stem:9x16 azalea_leaves azalea_plant azalea_side azalea_top azure_bluet bamboo_block bamboo_block_top bamboo_door_bottom bamboo_door_top bamboo_fence bamboo_fence_gate bamboo_fence_gate_particle bamboo_fence_particle bamboo_hanging_sign bamboo_large_leaves bamboo_mosaic bamboo_planks bamboo_shelf bamboo_sign bamboo_singleleaf:7x16 bamboo_small_leaves bamboo_stage0:11x16 bamboo_stalk bamboo_trapdoor barrel_bottom barrel_side barrel_top barrel_top_open basalt_side basalt_top beacon bed_down bed_head_north bedrock bee_nest_bottom bee_nest_front bee_nest_front_honey bee_nest_side bee_nest_top beehive_end beehive_front beehive_front_honey beehive_side beetroots_stage0 beetroots_stage1 beetroots_stage2 beetroots_stage3 bell_bottom:8x16 bell_side:8x16 bell_top:8x16 big_dripleaf_side:3x16 big_dripleaf_stem big_dripleaf_tip big_dripleaf_top birch_door_bottom birch_door_top birch_hanging_sign birch_leaves birch_log birch_log_top birch_planks birch_sapling birch_shelf birch_sign birch_trapdoor black_bed_foot_east black_bed_foot_south black_bed_foot_up black_bed_foot_west black_bed_head_east black_bed_head_up black_bed_head_west black_candle:2x16 black_candle_lit:2x16 black_concrete black_concrete_powder black_glazed_terracotta black_shulker_box black_stained_glass black_stained_glass_pane_top:9x16 black_terracotta black_wool blackstone blackstone_top blast_furnace_front blast_furnace_front_on~2 blast_furnace_side blast_furnace_top blue_bed_foot_east blue_bed_foot_south blue_bed_foot_up blue_bed_foot_west blue_bed_head_east blue_bed_head_up blue_bed_head_west blue_candle:2x16 blue_candle_lit:2x16 blue_concrete blue_concrete_powder blue_glazed_terracotta blue_ice blue_orchid blue_shulker_box blue_stained_glass blue_stained_glass_pane_top:9x16 blue_terracotta blue_wool bone_block_side bone_block_top bookshelf brain_coral brain_coral_block brain_coral_fan brewing_stand brewing_stand_base bricks brittle_ice_0 brittle_ice_1 brittle_ice_2 brittle_ice_3 brown_bed_foot_east brown_bed_foot_south brown_bed_foot_up brown_bed_foot_west brown_bed_head_east brown_bed_head_up brown_bed_head_west brown_candle:2x16 brown_candle_lit:2x16 brown_concrete brown_concrete_powder brown_glazed_terracotta brown_mushroom brown_mushroom_block brown_shulker_box brown_stained_glass brown_stained_glass_pane_top:9x16 brown_terracotta brown_wool bubble_coral bubble_coral_block bubble_coral_fan budding_amethyst bush cactus_bottom cactus_flower cactus_side cactus_top cake_bottom cake_inner cake_side cake_top calcite calcite_pillar_side calcite_pillar_top calibrated_sculk_sensor_amethyst:11x16 calibrated_sculk_sensor_input_side calibrated_sculk_sensor_top campfire_fire~8 campfire_log campfire_log_lit~4 candle:2x16 candle_lit:2x16 carrots_stage0 carrots_stage1 carrots_stage2 carrots_stage3 cartography_table_side1 cartography_table_side2 cartography_table_side3 cartography_table_top carved_pumpkin cauldron_bottom cauldron_inner cauldron_side cauldron_top cave_vines cave_vines_lit cave_vines_plant cave_vines_plant_lit chain_command_block_back~4 chain_command_block_conditional~4 chain_command_block_front~4 chain_command_block_side~4 cherry_door_bottom cherry_door_top cherry_hanging_sign cherry_leaves cherry_log cherry_log_top cherry_planks cherry_sapling cherry_shelf cherry_sign cherry_trapdoor chipped_anvil_top chiseled_bookshelf_empty chiseled_bookshelf_occupied chiseled_bookshelf_side chiseled_bookshelf_top chiseled_cinnabar chiseled_copper chiseled_deepslate chiseled_nether_bricks chiseled_packed_ice chiseled_polished_blackstone chiseled_quartz_block chiseled_quartz_block_top chiseled_red_sandstone chiseled_resin_bricks chiseled_sandstone chiseled_soulshale chiseled_stone_bricks chiseled_sulfur chiseled_tuff chiseled_tuff_bricks chiseled_tuff_bricks_top chiseled_tuff_top chorus_flower chorus_flower_dead chorus_plant cinnabar cinnabar_bricks clay closed_eyeblossom coal_block coal_ore coarse_dirt cobbled_deepslate cobblestone cobweb cocoa_stage0 cocoa_stage1 cocoa_stage2 command_block_back~4 command_block_conditional~4 command_block_front~4 command_block_side~4 comparator comparator_on composter_bottom composter_compost composter_ready composter_side composter_top conduit copper_bars copper_block copper_bulb copper_bulb_lit copper_bulb_lit_powered copper_bulb_powered copper_chain:6x16 copper_door_bottom copper_door_top copper_grate copper_lantern~3 copper_ore copper_torch:9x16 copper_trapdoor cornflower:11x16 cracked_deepslate_bricks cracked_deepslate_tiles cracked_nether_bricks cracked_polished_blackstone_bricks cracked_stone_bricks crafter_bottom crafter_east crafter_east_crafting crafter_east_triggered crafter_north crafter_north_crafting crafter_south crafter_south_triggered crafter_top crafter_top_crafting crafter_top_triggered crafter_west crafter_west_crafting crafter_west_triggered crafting_table_front crafting_table_side crafting_table_top creaking_heart creaking_heart_awake creaking_heart_dormant creaking_heart_top creaking_heart_top_awake creaking_heart_top_dormant crimson_door_bottom crimson_door_top crimson_fungus crimson_hanging_sign crimson_nylium crimson_nylium_side crimson_planks crimson_roots crimson_roots_pot crimson_shelf crimson_sign crimson_stem~5 crimson_stem_top crimson_trapdoor crying_obsidian cut_copper cut_red_sandstone cut_sandstone cyan_bed_foot_east cyan_bed_foot_south cyan_bed_foot_up cyan_bed_foot_west cyan_bed_head_east cyan_bed_head_up cyan_bed_head_west cyan_candle:2x16 cyan_candle_lit:2x16 cyan_concrete cyan_concrete_powder cyan_glazed_terracotta cyan_shulker_box cyan_stained_glass cyan_stained_glass_pane_top:9x16 cyan_terracotta cyan_wool damaged_anvil_top dandelion:11x16 dark_oak_door_bottom dark_oak_door_top dark_oak_hanging_sign dark_oak_leaves dark_oak_log dark_oak_log_top dark_oak_planks dark_oak_sapling dark_oak_shelf dark_oak_sign dark_oak_trapdoor dark_prismarine daylight_detector_inverted_top daylight_detector_side daylight_detector_top dead_brain_coral dead_brain_coral_block dead_brain_coral_fan dead_bubble_coral dead_bubble_coral_block dead_bubble_coral_fan dead_bush dead_fire_coral dead_fire_coral_block dead_fire_coral_fan dead_horn_coral dead_horn_coral_block dead_horn_coral_fan dead_tube_coral dead_tube_coral_block dead_tube_coral_fan debug debug2 deepslate deepslate_bricks deepslate_coal_ore deepslate_copper_ore deepslate_diamond_ore deepslate_emerald_ore deepslate_gold_ore deepslate_iron_ore deepslate_lapis_ore deepslate_redstone_ore deepslate_tiles deepslate_top destroy_oit_stage_0 destroy_oit_stage_1 destroy_oit_stage_2 destroy_oit_stage_3 destroy_oit_stage_4 destroy_oit_stage_5 destroy_oit_stage_6 destroy_oit_stage_7 destroy_oit_stage_8 destroy_oit_stage_9 destroy_stage_0 destroy_stage_1 destroy_stage_2 destroy_stage_3 destroy_stage_4 destroy_stage_5 destroy_stage_6 destroy_stage_7 destroy_stage_8 destroy_stage_9 detector_rail detector_rail_on diamond_block diamond_ore diorite dirt dirt_path_side dirt_path_top dispenser_front dispenser_front_vertical dragon_egg dried_ghast_hydration_0_bottom dried_ghast_hydration_0_east dried_ghast_hydration_0_north dried_ghast_hydration_0_south dried_ghast_hydration_0_tentacles dried_ghast_hydration_0_top dried_ghast_hydration_0_west dried_ghast_hydration_1_bottom dried_ghast_hydration_1_east dried_ghast_hydration_1_north dried_ghast_hydration_1_south dried_ghast_hydration_1_tentacles dried_ghast_hydration_1_top dried_ghast_hydration_1_west dried_ghast_hydration_2_bottom dried_ghast_hydration_2_east dried_ghast_hydration_2_north dried_ghast_hydration_2_south dried_ghast_hydration_2_tentacles dried_ghast_hydration_2_top dried_ghast_hydration_2_west dried_ghast_hydration_3_bottom dried_ghast_hydration_3_east dried_ghast_hydration_3_north dried_ghast_hydration_3_south dried_ghast_hydration_3_tentacles dried_ghast_hydration_3_top dried_ghast_hydration_3_west dried_kelp_bottom dried_kelp_side dried_kelp_top dripstone_block dropper_front dropper_front_vertical emerald_block emerald_ore enchanting_table_bottom enchanting_table_side enchanting_table_top end_portal_frame_eye end_portal_frame_side end_portal_frame_top end_rod:6x16 end_stone end_stone_bricks exposed_chiseled_copper exposed_copper exposed_copper_bars exposed_copper_bulb exposed_copper_bulb_lit exposed_copper_bulb_lit_powered exposed_copper_bulb_powered exposed_copper_chain:6x16 exposed_copper_door_bottom exposed_copper_door_top exposed_copper_grate exposed_copper_lantern~3 exposed_copper_trapdoor exposed_cut_copper exposed_lightning_rod:4x16 farmland farmland_moist fern fire_0~32 fire_1~32 fire_coral fire_coral_block fire_coral_fan firefly_bush firefly_bush_emissive:9x16~10 fletching_table_front fletching_table_side fletching_table_top flower_pot:11x16 flowering_azalea_leaves flowering_azalea_side flowering_azalea_top frogspawn frosted_ice_0 frosted_ice_1 frosted_ice_2 frosted_ice_3 furnace_front furnace_front_on furnace_side furnace_top gilded_blackstone glass glass_pane_top:9x16 glow_item_frame glow_lichen glowstone gold_block gold_ore golden_dandelion:11x16 granite grass_block_side grass_block_side_overlay grass_block_snow grass_block_top gravel gray_bed_foot_east gray_bed_foot_south gray_bed_foot_up gray_bed_foot_west gray_bed_head_east gray_bed_head_up gray_bed_head_west gray_candle:2x16 gray_candle_lit:2x16 gray_concrete gray_concrete_powder gray_glazed_terracotta gray_shulker_box gray_stained_glass gray_stained_glass_pane_top:9x16 gray_terracotta gray_wool green_bed_foot_east green_bed_foot_south green_bed_foot_up green_bed_foot_west green_bed_head_east green_bed_head_up green_bed_head_west green_candle:2x16 green_candle_lit:2x16 green_concrete green_concrete_powder green_glazed_terracotta green_shulker_box green_stained_glass green_stained_glass_pane_top:9x16 green_terracotta green_wool grindstone_pivot:10x16 grindstone_round:8x16 grindstone_side hanging_roots hay_block_side hay_block_top heavy_core honey_block_bottom honey_block_side honey_block_top honeycomb_block hopper_inside hopper_outside hopper_top horn_coral horn_coral_block horn_coral_fan ice ice_crystal icicle_base icicle_frustum:11x16 icicle_middle icicle_side icicle_tip:11x16 icicle_tip_merge:11x16 icicle_top iron_bars iron_block iron_chain:6x16 iron_door_bottom iron_door_top iron_ore iron_trapdoor item_frame jack_o_lantern jigsaw_bottom jigsaw_lock jigsaw_side jigsaw_top jukebox_bottom jukebox_side jukebox_top jungle_door_bottom jungle_door_top jungle_hanging_sign jungle_leaves jungle_log jungle_log_top jungle_planks jungle_sapling jungle_shelf jungle_sign jungle_trapdoor kelp~20 kelp_plant~20 ladder lantern~3 lapis_block lapis_ore large_amethyst_bud large_fern_bottom large_fern_top lava_flow~16 lava_still~20 leaf_litter lectern_base lectern_front lectern_sides lectern_top lever:9x16 light_blue_bed_foot_east light_blue_bed_foot_south light_blue_bed_foot_up light_blue_bed_foot_west light_blue_bed_head_east light_blue_bed_head_up light_blue_bed_head_west light_blue_candle:2x16 light_blue_candle_lit:2x16 light_blue_concrete light_blue_concrete_powder light_blue_glazed_terracotta light_blue_shulker_box light_blue_stained_glass light_blue_stained_glass_pane_top:9x16 light_blue_terracotta light_blue_wool light_gray_bed_foot_east light_gray_bed_foot_south light_gray_bed_foot_up light_gray_bed_foot_west light_gray_bed_head_east light_gray_bed_head_up light_gray_bed_head_west light_gray_candle:2x16 light_gray_candle_lit:2x16 light_gray_concrete light_gray_concrete_powder light_gray_glazed_terracotta light_gray_shulker_box light_gray_stained_glass light_gray_stained_glass_pane_top:9x16 light_gray_terracotta light_gray_wool lightning_rod:4x16 lightning_rod_on lilac_bottom lilac_top lily_of_the_valley lily_pad lime_bed_foot_east lime_bed_foot_south lime_bed_foot_up lime_bed_foot_west lime_bed_head_east lime_bed_head_up lime_bed_head_west lime_candle:2x16 lime_candle_lit:2x16 lime_concrete lime_concrete_powder lime_glazed_terracotta lime_shulker_box lime_stained_glass lime_stained_glass_pane_top:9x16 lime_terracotta lime_wool lodestone_side lodestone_top loom_bottom loom_front loom_side loom_top magenta_bed_foot_east magenta_bed_foot_south magenta_bed_foot_up magenta_bed_foot_west magenta_bed_head_east magenta_bed_head_up magenta_bed_head_west magenta_candle:2x16 magenta_candle_lit:2x16 magenta_concrete magenta_concrete_powder magenta_glazed_terracotta magenta_shulker_box magenta_stained_glass magenta_stained_glass_pane_top:9x16 magenta_terracotta magenta_wool magma~3 mangrove_door_bottom mangrove_door_top mangrove_hanging_sign mangrove_leaves mangrove_log mangrove_log_top mangrove_planks mangrove_propagule:11x16 mangrove_propagule_hanging:10x16 mangrove_roots_side mangrove_roots_top mangrove_shelf mangrove_sign mangrove_trapdoor medium_amethyst_bud melon_side melon_stem:11x16 melon_top moss_block mossy_cobblestone mossy_stone_bricks mud mud_bricks muddy_mangrove_roots_side muddy_mangrove_roots_top mushroom_block_inside mushroom_stem mycelium_side mycelium_top nether_bricks nether_gold_ore nether_portal~32 nether_quartz_ore nether_sprouts nether_wart_block nether_wart_stage0 nether_wart_stage1 nether_wart_stage2 netherite_block netherrack note_block oak_door_bottom oak_door_top oak_hanging_sign oak_leaves oak_log oak_log_top oak_planks oak_sapling oak_shelf oak_sign oak_trapdoor observer_back observer_back_on observer_front observer_side observer_top obsidian ochre_froglight_side ochre_froglight_top open_eyeblossom open_eyeblossom_emissive:10x16 orange_bed_foot_east orange_bed_foot_south orange_bed_foot_up orange_bed_foot_west orange_bed_head_east orange_bed_head_up orange_bed_head_west orange_candle:2x16 orange_candle_lit:2x16 orange_concrete orange_concrete_powder orange_glazed_terracotta orange_poplar_leaves orange_shulker_box orange_stained_glass orange_stained_glass_pane_top:9x16 orange_terracotta orange_tulip:10x16 orange_wool oxeye_daisy:11x16 oxidized_chiseled_copper oxidized_copper oxidized_copper_bars oxidized_copper_bulb oxidized_copper_bulb_lit oxidized_copper_bulb_lit_powered oxidized_copper_bulb_powered oxidized_copper_chain:6x16 oxidized_copper_door_bottom oxidized_copper_door_top oxidized_copper_grate oxidized_copper_lantern~3 oxidized_copper_trapdoor oxidized_cut_copper oxidized_lightning_rod:4x16 packed_ice packed_ice_bricks packed_mud pale_hanging_moss pale_hanging_moss_tip pale_moss_block pale_moss_carpet pale_moss_carpet_side_small pale_moss_carpet_side_tall pale_oak_door_bottom pale_oak_door_top pale_oak_hanging_sign pale_oak_leaves pale_oak_log pale_oak_log_top pale_oak_planks pale_oak_sapling pale_oak_shelf pale_oak_sign pale_oak_trapdoor pearlescent_froglight_side pearlescent_froglight_top peony_bottom peony_top pink_bed_foot_east pink_bed_foot_south pink_bed_foot_up pink_bed_foot_west pink_bed_head_east pink_bed_head_up pink_bed_head_west pink_candle:2x16 pink_candle_lit:2x16 pink_concrete pink_concrete_powder pink_glazed_terracotta pink_petals pink_petals_stem:1x16 pink_shulker_box pink_stained_glass pink_stained_glass_pane_top:9x16 pink_terracotta pink_tulip:10x16 pink_wool piston_bottom piston_inner piston_side piston_top piston_top_sticky pitcher_crop_bottom pitcher_crop_bottom_stage_1 pitcher_crop_bottom_stage_2 pitcher_crop_bottom_stage_3 pitcher_crop_bottom_stage_4 pitcher_crop_side pitcher_crop_top pitcher_crop_top_stage_3 pitcher_crop_top_stage_4 podzol_side podzol_top pointed_dripstone_down_base pointed_dripstone_down_frustum pointed_dripstone_down_middle pointed_dripstone_down_tip pointed_dripstone_down_tip_merge pointed_dripstone_up_base pointed_dripstone_up_frustum pointed_dripstone_up_middle pointed_dripstone_up_tip pointed_dripstone_up_tip_merge polished_andesite polished_basalt_side polished_basalt_top polished_blackstone polished_blackstone_bricks polished_calcite polished_calcite_bricks polished_calcite_slab_side polished_cinnabar polished_deepslate polished_diorite polished_granite polished_sulfur polished_tuff poplar_door_bottom poplar_door_top poplar_hanging_sign poplar_log poplar_log_top poplar_planks poplar_sapling poplar_shelf poplar_sign poplar_trapdoor poppy potatoes_stage0 potatoes_stage1 potatoes_stage2 potatoes_stage3 potent_sulfur potted_azalea_bush_plant potted_azalea_bush_side potted_azalea_bush_top potted_flowering_azalea_bush_plant potted_flowering_azalea_bush_side potted_flowering_azalea_bush_top powder_snow powered_rail powered_rail_on prismarine~4 prismarine_bricks pumpkin_side pumpkin_stem:11x16 pumpkin_top purple_bed_foot_east purple_bed_foot_south purple_bed_foot_up purple_bed_foot_west purple_bed_head_east purple_bed_head_up purple_bed_head_west purple_candle:2x16 purple_candle_lit:2x16 purple_concrete purple_concrete_powder purple_glazed_terracotta purple_shulker_box purple_stained_glass purple_stained_glass_pane_top:9x16 purple_terracotta purple_wool purpur_block purpur_pillar_side purpur_pillar_top quartz_block_bottom quartz_block_side quartz_block_top quartz_bricks quartz_pillar_side quartz_pillar_top rail rail_corner raw_copper_block raw_gold_block raw_iron_block red_bed_foot_east red_bed_foot_south red_bed_foot_up red_bed_foot_west red_bed_head_east red_bed_head_up red_bed_head_west red_candle:2x16 red_candle_lit:2x16 red_concrete red_concrete_powder red_glazed_terracotta red_mushroom red_mushroom_block red_nether_bricks red_poplar_leaves red_sand red_sandstone red_sandstone_bottom red_sandstone_top red_shrub red_shulker_box red_stained_glass red_stained_glass_pane_top:9x16 red_terracotta red_tulip red_wool redstone_block redstone_dust_dot redstone_dust_line0:10x16 redstone_dust_line1:10x16 redstone_dust_overlay:0x16 redstone_lamp redstone_lamp_on redstone_ore redstone_torch:10x16 redstone_torch_off:9x16 reinforced_deepslate_bottom reinforced_deepslate_side reinforced_deepslate_top repeater repeater_on repeating_command_block_back~4 repeating_command_block_conditional~4 repeating_command_block_front~4 repeating_command_block_side~4 resin_block resin_bricks resin_clump respawn_anchor_bottom respawn_anchor_side0 respawn_anchor_side1 respawn_anchor_side2 respawn_anchor_side3 respawn_anchor_side4 respawn_anchor_top~32 respawn_anchor_top_off rooted_dirt rose_bush_bottom rose_bush_top sand sandstone sandstone_bottom sandstone_top scaffolding_bottom scaffolding_side scaffolding_top sculk~4 sculk_catalyst_bottom sculk_catalyst_side sculk_catalyst_side_bloom~8 sculk_catalyst_top sculk_catalyst_top_bloom~8 sculk_sensor_bottom sculk_sensor_side sculk_sensor_tendril_active:11x16~16 sculk_sensor_tendril_inactive:11x16~16 sculk_sensor_top sculk_shrieker_bottom sculk_shrieker_can_summon_inner_top~10 sculk_shrieker_inner_top~10 sculk_shrieker_side sculk_shrieker_top sculk_vein~4 sea_lantern~5 sea_pickle seagrass~18 shelf_mushroom_particle shelf_mushroom_stage0 shelf_mushroom_stage1 short_dry_grass short_grass shroomlight shulker_box slime_block small_amethyst_bud small_dripleaf_side:8x16 small_dripleaf_stem_bottom small_dripleaf_stem_top small_dripleaf_top:8x16 smithing_table_bottom smithing_table_front smithing_table_side smithing_table_top smoker_bottom smoker_front smoker_front_on~3 smoker_side smoker_top smooth_basalt smooth_stone smooth_stone_slab_side sniffer_egg_not_cracked_bottom sniffer_egg_not_cracked_east sniffer_egg_not_cracked_north sniffer_egg_not_cracked_south sniffer_egg_not_cracked_top sniffer_egg_not_cracked_west sniffer_egg_slightly_cracked_bottom sniffer_egg_slightly_cracked_east sniffer_egg_slightly_cracked_north sniffer_egg_slightly_cracked_south sniffer_egg_slightly_cracked_top sniffer_egg_slightly_cracked_west sniffer_egg_very_cracked_bottom sniffer_egg_very_cracked_east sniffer_egg_very_cracked_north sniffer_egg_very_cracked_south sniffer_egg_very_cracked_top sniffer_egg_very_cracked_west snow snow_bricks soul_campfire_fire~8 soul_campfire_log_lit~4 soul_fire_0~32 soul_fire_1~32 soul_lantern~3 soul_sand soul_soil soul_torch:9x16 spawner sponge spore_blossom spore_blossom_base spruce_door_bottom spruce_door_top spruce_hanging_sign spruce_leaves spruce_log spruce_log_top spruce_planks spruce_sapling spruce_shelf spruce_sign spruce_trapdoor stone stone_bricks stonecutter_bottom stonecutter_saw~3 stonecutter_side stonecutter_top straw_bed straw_bed_particle stripped_acacia_log stripped_acacia_log_top stripped_bamboo_block stripped_bamboo_block_top stripped_birch_log stripped_birch_log_top stripped_cherry_log stripped_cherry_log_top stripped_crimson_stem stripped_crimson_stem_top stripped_dark_oak_log stripped_dark_oak_log_top stripped_jungle_log stripped_jungle_log_top stripped_mangrove_log stripped_mangrove_log_top stripped_oak_log stripped_oak_log_top stripped_pale_oak_log stripped_pale_oak_log_top stripped_poplar_log stripped_poplar_log_top stripped_spruce_log stripped_spruce_log_top stripped_warped_stem stripped_warped_stem_top structure_block structure_block_corner structure_block_data structure_block_load structure_block_save sugar_cane sulfur sulfur_bricks sulfur_spike_down_base sulfur_spike_down_frustum sulfur_spike_down_middle sulfur_spike_down_tip sulfur_spike_down_tip_merge sulfur_spike_up_base sulfur_spike_up_frustum sulfur_spike_up_middle sulfur_spike_up_tip sulfur_spike_up_tip_merge sunflower_back sunflower_bottom sunflower_front sunflower_top:11x16 suspicious_gravel_0 suspicious_gravel_1 suspicious_gravel_2 suspicious_gravel_3 suspicious_sand_0 suspicious_sand_1 suspicious_sand_2 suspicious_sand_3 sweet_berry_bush_stage0 sweet_berry_bush_stage1 sweet_berry_bush_stage2 sweet_berry_bush_stage3 tall_dry_grass tall_grass_bottom tall_grass_top tall_seagrass_bottom~19 tall_seagrass_top:11x16~19 target_side target_top terracotta test_block_accept test_block_fail test_block_log test_block_start test_instance_block tinted_glass tnt_bottom tnt_side tnt_top torch:9x16 torchflower torchflower_crop_stage0 torchflower_crop_stage1 trial_spawner_bottom trial_spawner_side_active trial_spawner_side_active_ominous trial_spawner_side_inactive trial_spawner_side_inactive_ominous trial_spawner_top_active trial_spawner_top_active_ominous trial_spawner_top_ejecting_reward trial_spawner_top_ejecting_reward_ominous trial_spawner_top_inactive trial_spawner_top_inactive_ominous tripwire tripwire_hook:11x16 tube_coral tube_coral_block tube_coral_fan tuff tuff_bricks turtle_egg turtle_egg_slightly_cracked turtle_egg_very_cracked twisting_vines twisting_vines_plant vault_bottom vault_bottom_ominous vault_front_ejecting vault_front_ejecting_ominous vault_front_off vault_front_off_ominous vault_front_on vault_front_on_ominous vault_side_off vault_side_off_ominous vault_side_on vault_side_on_ominous vault_top vault_top_ejecting vault_top_ejecting_ominous vault_top_ominous verdant_froglight_side verdant_froglight_top vine warped_door_bottom warped_door_top warped_fungus warped_hanging_sign warped_nylium warped_nylium_side warped_planks warped_roots warped_roots_pot warped_shelf warped_sign warped_stem~5 warped_stem_top warped_trapdoor warped_wart_block water_flow~32 water_overlay water_still~32 weathered_chiseled_copper weathered_copper weathered_copper_bars weathered_copper_bulb weathered_copper_bulb_lit weathered_copper_bulb_lit_powered weathered_copper_bulb_powered weathered_copper_chain:6x16 weathered_copper_door_bottom weathered_copper_door_top weathered_copper_grate weathered_copper_lantern~3 weathered_copper_trapdoor weathered_cut_copper weathered_lightning_rod:4x16 weeping_vines weeping_vines_plant wet_sponge wheat_stage0 wheat_stage1 wheat_stage2 wheat_stage3 wheat_stage4 wheat_stage5 wheat_stage6 wheat_stage7 white_bed_foot_east white_bed_foot_south white_bed_foot_up white_bed_foot_west white_bed_head_east white_bed_head_up white_bed_head_west white_candle:2x16 white_candle_lit:2x16 white_concrete white_concrete_powder white_glazed_terracotta white_shulker_box white_stained_glass white_stained_glass_pane_top:9x16 white_terracotta white_tulip:11x16 white_wool wildflowers wildflowers_stem:1x16 wither_rose yellow_bed_foot_east yellow_bed_foot_south yellow_bed_foot_up yellow_bed_foot_west yellow_bed_head_east yellow_bed_head_up yellow_bed_head_west yellow_candle:2x16 yellow_candle_lit:2x16 yellow_concrete yellow_concrete_powder yellow_glazed_terracotta yellow_poplar_leaves yellow_shulker_box yellow_stained_glass yellow_stained_glass_pane_top:9x16 yellow_terracotta yellow_wool
+
+# misc/
+## misc/
+credits_vignette:64x64 enchanted_glint_armor:64x64 enchanted_glint_item:64x64 forcefield nausea:64x64 powder_snow_outline:64x64 pumpkinblur:64x64 shadow:63x64 spyglass_scope:64x64 underwater unknown_pack:64x64 unknown_server:64x64 vignette:64x64
+
+# trims/ - Armor trim sheets
+## trims/entity/humanoid/
+bolt:56x32 coast:56x32 dune:56x32 eye:56x32 flow:56x32 host:56x32 raiser:56x32 rib:56x32 sentry:56x32 shaper:56x32 silence:56x32 snout:56x32 spire:56x32 tide:56x32 vex:56x32 ward:57x32 wayfinder:56x32 wild:56x32
+## trims/entity/humanoid_leggings/
+bolt:40x32 coast:40x32 dune:40x32 eye:40x32 flow:40x32 host:40x32 raiser:40x32 rib:40x32 sentry:16x32 shaper:40x32 silence:40x32 snout:28x32 spire:40x32 tide:40x32 vex:9x32 ward:40x32 wayfinder:40x32 wild:40x32
+## trims/items/
+boots_trim chestplate_trim helmet_trim leggings_trim
+
+# entity/ - UNFOLDED mob skins (UV sheets), not a mob picture. Rarely useful
+## entity/allay/
+allay:29x32
+## entity/armadillo/
+armadillo:59x64 armadillo_baby:32x64
+## entity/armorstand/
+armorstand:64x64
+## entity/axolotl/
+axolotl_blue:36x64 axolotl_blue_baby:32x32 axolotl_cyan:36x64 axolotl_cyan_baby:32x32 axolotl_gold:36x64 axolotl_gold_baby:32x32 axolotl_lucy:36x64 axolotl_lucy_baby:32x32 axolotl_wild:36x64 axolotl_wild_baby:32x32
+## entity/banner/
+banner_base:52x64 base:42x64 border:42x64 bricks:42x64 circle:38x64 creeper:41x64 cross:42x64 curly_border:42x64 diagonal_left:42x64 diagonal_right:42x64 diagonal_up_left:42x64 diagonal_up_right:42x64 flow:39x64 flower:41x64 globe:40x64 gradient:42x64 gradient_up:42x64 guster:39x64 half_horizontal:42x64 half_horizontal_bottom:42x64 half_vertical:42x64 half_vertical_right:41x64 mojang:40x64 piglin:40x64 rhombus:39x64 skull:40x64 small_stripes:41x64 square_bottom_left:42x64 square_bottom_right:41x64 square_top_left:42x64 square_top_right:32x64 straight_cross:42x64 stripe_bottom:42x64 stripe_center:35x64 stripe_downleft:42x64 stripe_downright:42x64 stripe_left:42x64 stripe_middle:42x64 stripe_right:41x64 stripe_top:42x64 triangle_bottom:42x64 triangle_top:42x64 triangles_bottom:42x64 triangles_top:42x64
+## entity/bat/
+bat:28x32
+## entity/beacon/
+beacon_beam
+## entity/bear/
+polarbear:65x50 polarbear_baby:40x64
+## entity/bee/
+bee:34x64 bee_angry:34x64 bee_angry_baby:18x32 bee_angry_nectar:34x64 bee_angry_nectar_baby:18x32 bee_baby:18x32 bee_nectar:34x64 bee_nectar_baby:18x32 bee_stinger:4x16
+## entity/bell/
+bell_body:32x32
+## entity/blaze/
+blaze:32x32
+## entity/boat/
+acacia:80x50 bamboo:63x50 birch:80x50 cherry:80x50 dark_oak:80x50 jungle:97x50 mangrove:80x50 oak:80x50 pale_oak:80x50 poplar:80x50 spruce:80x50
+## entity/breeze/
+breeze:32x32 breeze_eyes:22x32 breeze_wind:64x64
+## entity/camel/
+camel:63x64 camel_baby:60x64 camel_husk:63x64
+## entity/cat/
+cat_all_black:48x32 cat_all_black_baby:30x32 cat_black:48x32 cat_black_baby:30x32 cat_british_shorthair:48x32 cat_british_shorthair_baby:30x32 cat_calico:48x32 cat_calico_baby:30x32 cat_collar:40x32 cat_collar_baby:13x32 cat_jellie:48x32 cat_jellie_baby:30x32 cat_persian:48x32 cat_persian_baby:30x32 cat_ragdoll:48x32 cat_ragdoll_baby:30x32 cat_red:48x32 cat_red_baby:30x32 cat_siamese:48x32 cat_siamese_baby:30x32 cat_tabby:48x32 cat_tabby_baby:30x32 cat_white:48x32 cat_white_baby:30x32 ocelot:48x32 ocelot_baby:30x32
+## entity/chest/
+christmas:56x64 christmas_left:58x64 christmas_right:58x64 copper:56x64 copper_exposed:56x64 copper_exposed_left:58x64 copper_exposed_right:58x64 copper_left:58x64 copper_oxidized:56x64 copper_oxidized_left:58x64 copper_oxidized_right:58x64 copper_right:58x64 copper_weathered:56x64 copper_weathered_left:58x64 copper_weathered_right:58x64 ender:56x64 normal:56x64 normal_left:58x64 normal_right:58x64 trapped:56x64 trapped_left:58x64 trapped_right:58x64
+## entity/chest_boat/
+acacia:51x64 bamboo:40x64 birch:51x64 cherry:51x64 dark_oak:51x64 jungle:51x64 mangrove:51x64 oak:51x64 pale_oak:51x64 poplar:51x64 spruce:51x64
+## entity/chicken/
+chicken_cold:64x32 chicken_cold_baby chicken_temperate:38x32 chicken_temperate_baby chicken_warm:38x32 chicken_warm_baby
+## entity/conduit/
+base:24x16 break_particle cage:32x16 closed_eye:8x16 open_eye:8x16 wind:0x32~22 wind_vertical:0x32~22
+## entity/copper_golem/
+copper_golem:64x64 copper_golem_exposed:64x64 copper_golem_eyes:17x64 copper_golem_eyes_exposed:17x64 copper_golem_eyes_oxidized:17x64 copper_golem_eyes_weathered:17x64 copper_golem_oxidized:64x64 copper_golem_weathered:64x64
+## entity/cow/
+cow_cold:64x64 cow_cold_baby:46x64 cow_temperate:62x64 cow_temperate_baby:46x64 cow_warm:62x64 cow_warm_baby:46x64 mooshroom_brown:62x64 mooshroom_brown_baby:46x64 mooshroom_red:62x64 mooshroom_red_baby:46x64
+## entity/creaking/
+creaking:64x64 creaking_eyes:12x64
+## entity/creeper/
+creeper:40x32 creeper_armor:64x32
+## entity/cushion/
+black_cushion:64x64 blue_cushion:64x64 brown_cushion:64x64 cyan_cushion:64x64 gray_cushion:64x64 green_cushion:64x64 light_blue_cushion:64x64 light_gray_cushion:64x64 lime_cushion:64x64 magenta_cushion:64x64 orange_cushion:64x64 pink_cushion:64x64 purple_cushion:64x64 red_cushion:64x64 white_cushion:64x64 yellow_cushion:64x64
+## entity/decorated_pot/
+angler_pottery_pattern archer_pottery_pattern arms_up_pottery_pattern blade_pottery_pattern brewer_pottery_pattern burn_pottery_pattern danger_pottery_pattern decorated_pot_base:32x32 decorated_pot_side explorer_pottery_pattern flow_pottery_pattern friend_pottery_pattern guster_pottery_pattern heart_pottery_pattern heartbreak_pottery_pattern howl_pottery_pattern miner_pottery_pattern mourner_pottery_pattern plenty_pottery_pattern prize_pottery_pattern scrape_pottery_pattern sheaf_pottery_pattern shelter_pottery_pattern skull_pottery_pattern snort_pottery_pattern
+## entity/dolphin/
+dolphin:64x64 dolphin_baby:62x64
+## entity/enchantment/
+enchanting_table_book:64x32
+## entity/end_crystal/
+end_crystal:100x50 end_crystal_beam:4x64
+## entity/end_portal/
+end_gateway_beam end_portal:64x64
+## entity/enderdragon/
+dragon:63x64 dragon_exploding:63x64 dragon_eyes:53x64 dragon_fireball
+## entity/enderman/
+enderman:64x32 enderman_eyes:16x32
+## entity/endermite/
+endermite:22x32
+## entity/equipment/camel_husk_saddle/
+saddle:61x64
+## entity/equipment/camel_saddle/
+saddle:61x64
+## entity/equipment/donkey_saddle/
+saddle:54x64
+## entity/equipment/happy_ghast_body/
+black_harness:64x64 blue_harness:64x64 brown_harness:64x64 cyan_harness:64x64 gray_harness:64x64 green_harness:64x64 light_blue_harness:64x64 light_gray_harness:64x64 lime_harness:64x64 magenta_harness:64x64 orange_harness:64x64 pink_harness:64x64 purple_harness:64x64 red_harness:64x64 white_harness:64x64 yellow_harness:64x64
+## entity/equipment/horse_body/
+copper:64x64 diamond:64x64 gold:64x64 iron:64x64 leather:64x64 leather_overlay:64x64 netherite:64x64
+## entity/equipment/horse_saddle/
+saddle:54x64
+## entity/equipment/humanoid/
+chainmail:56x32 copper:56x32 diamond:56x32 gold:56x32 iron:56x32 leather:56x32 leather_overlay:29x32 netherite:56x32 turtle_scute:32x32
+## entity/equipment/humanoid_baby/
+chainmail:40x64 copper:40x64 diamond:40x64 gold:40x64 iron:40x64 leather:40x64 leather_overlay:31x64 netherite:40x64 turtle_scute:34x64
+## entity/equipment/humanoid_leggings/
+chainmail:40x32 copper:40x32 diamond:40x32 gold:40x32 iron:40x32 leather:40x32 leather_overlay:40x32 netherite:40x32
+## entity/equipment/llama_body/
+black:57x50 blue:57x50 brown:57x50 cyan:57x50 gray:57x50 green:57x50 light_blue:57x50 light_gray:57x50 lime:57x50 magenta:57x50 orange:57x50 pink:57x50 purple:57x50 red:57x50 trader_llama:57x50 trader_llama_baby:32x64 white:57x50 yellow:57x50
+## entity/equipment/mule_saddle/
+saddle:54x64
+## entity/equipment/nautilus_body/
+copper:31x64 diamond:31x64 gold:31x64 iron:31x64 netherite:31x64
+## entity/equipment/nautilus_saddle/
+saddle:20x64
+## entity/equipment/pig_saddle/
+saddle:64x64
+## entity/equipment/skeleton_horse_saddle/
+saddle:54x64
+## entity/equipment/strider_saddle/
+saddle:21x64
+## entity/equipment/wings/
+elytra:46x32
+## entity/equipment/wolf_body/
+armadillo_scute:51x32 armadillo_scute_overlay:51x32
+## entity/equipment/zombie_horse_saddle/
+saddle:54x64
+## entity/experience/
+experience_orb:63x64
+## entity/fish/
+cod:32x32 pufferfish:32x32 salmon:32x32 tropical_a:30x32 tropical_a_pattern_1:31x32 tropical_a_pattern_2:31x32 tropical_a_pattern_3:32x32 tropical_a_pattern_4:32x32 tropical_a_pattern_5:31x32 tropical_a_pattern_6:32x32 tropical_b:32x32 tropical_b_pattern_1:32x32 tropical_b_pattern_2:32x32 tropical_b_pattern_3:32x32 tropical_b_pattern_4:31x32 tropical_b_pattern_5:31x32 tropical_b_pattern_6:32x32
+## entity/fishing/
+fishing_hook:6x8
+## entity/fox/
+fox:48x32 fox_baby:30x32 fox_sleep:48x32 fox_sleep_baby:30x32 fox_snow:48x32 fox_snow_baby:30x32 fox_snow_sleep:48x32 fox_snow_sleep_baby:30x32
+## entity/frog/
+frog_cold:46x48 frog_temperate:46x48 frog_warm:46x48
+## entity/ghast/
+ghast:100x50 ghast_shooting:100x50 happy_ghast:64x64 happy_ghast_baby:64x64 happy_ghast_ropes:64x64
+## entity/goat/
+goat:64x64 goat_baby:37x64
+## entity/guardian/
+guardian:64x64 guardian_beam:31x32 guardian_elder:64x64
+## entity/hoglin/
+hoglin:100x50 hoglin_baby:60x64 zoglin:99x50 zoglin_baby:60x64
+## entity/horse/
+donkey:64x64 donkey_baby:46x64 horse_black:64x64 horse_black_baby:46x64 horse_brown:64x64 horse_brown_baby:46x64 horse_chestnut:64x64 horse_chestnut_baby:46x64 horse_creamy:64x64 horse_creamy_baby:46x64 horse_darkbrown:64x64 horse_darkbrown_baby:46x64 horse_gray:64x64 horse_gray_baby:46x64 horse_markings_blackdots:64x64 horse_markings_blackdots_baby:44x64 horse_markings_white:64x64 horse_markings_white_baby:24x64 horse_markings_whitedots:60x64 horse_markings_whitedots_baby:44x64 horse_markings_whitefield:64x64 horse_markings_whitefield_baby:44x64 horse_skeleton:64x64 horse_skeleton_baby:46x64 horse_white:64x64 horse_white_baby:46x64 horse_zombie:64x64 horse_zombie_baby:46x64 mule:64x64 mule_baby:46x64
+## entity/illager/
+evoker:64x64 evoker_fangs:64x32 illusioner:64x64 pillager:56x64 ravager:64x64 vex:31x32 vex_charging:31x32 vindicator:64x64
+## entity/iron_golem/
+iron_golem:41x64 iron_golem_crackiness_high:41x64 iron_golem_crackiness_low:41x64 iron_golem_crackiness_medium:41x64
+## entity/lead_knot/
+lead_knot:24x32
+## entity/llama/
+llama_brown:57x50 llama_brown_baby:42x64 llama_creamy:57x50 llama_creamy_baby:42x64 llama_gray:57x50 llama_gray_baby:42x64 llama_spit:8x32 llama_white:57x50 llama_white_baby:42x64
+## entity/minecart/
+minecart:44x32
+## entity/nautilus/
+nautilus:39x64 nautilus_baby:36x64 zombie_nautilus:39x64 zombie_nautilus_coral:39x64
+## entity/panda/
+aggressive_panda_baby:41x64 brown_panda_baby:41x64 lazy_panda_baby:41x64 panda:64x64 panda_aggressive:64x64 panda_baby:41x64 panda_brown:64x64 panda_lazy:64x64 panda_playful:64x64 panda_weak:64x64 panda_worried:64x64 playful_panda_baby:41x64 weak_panda_baby:41x64 worried_panda_baby:41x64
+## entity/parrot/
+parrot_blue:32x32 parrot_green:32x32 parrot_grey:32x32 parrot_red_blue:32x32 parrot_yellow_blue:32x32
+## entity/phantom/
+phantom:61x64 phantom_eyes:12x64
+## entity/pig/
+pig_cold:64x64 pig_cold_baby:32x32 pig_temperate:64x64 pig_temperate_baby:32x32 pig_warm:64x64 pig_warm_baby:32x32
+## entity/piglin/
+piglin:61x64 piglin_baby:38x64 piglin_brute:61x64 zombified_piglin:61x64 zombified_piglin_baby:38x64
+## entity/player/slim/
+alex:62x64 ari:62x64 efe:64x64 kai:64x64 makena:62x64 noor:62x64 steve:62x64 sunny:62x64 zuri:62x64
+## entity/player/wide/
+alex:64x64 ari:64x64 efe:64x64 kai:64x64 makena:64x64 noor:64x64 steve:64x64 sunny:64x64 zuri:64x64
+## entity/projectiles/
+arrow:32x32 arrow_spectral:32x32 arrow_tipped:32x32 wind_charge:64x32
+## entity/rabbit/
+rabbit_black:52x64 rabbit_black_baby:30x32 rabbit_brown:52x64 rabbit_brown_baby:30x32 rabbit_caerbannog:52x64 rabbit_caerbannog_baby:30x32 rabbit_gold:52x64 rabbit_gold_baby:30x32 rabbit_salt:52x64 rabbit_salt_baby:30x32 rabbit_toast:52x64 rabbit_toast_baby:30x32 rabbit_white:52x64 rabbit_white_baby:30x32 rabbit_white_splotched:52x64 rabbit_white_splotched_baby:30x32
+## entity/sheep/
+sheep:56x32 sheep_baby:32x32 sheep_wool:56x32 sheep_wool_baby:32x32 sheep_wool_undercoat:56x32
+## entity/shield/
+base:12x64 border:12x64 bricks:12x64 circle:10x64 creeper:10x64 cross:12x64 curly_border:12x64 diagonal_left:12x64 diagonal_right:12x64 diagonal_up_left:12x64 diagonal_up_right:12x64 flow:11x64 flower:11x64 globe:11x64 gradient:12x64 gradient_up:12x64 guster:11x64 half_horizontal:12x64 half_horizontal_bottom:12x64 half_vertical:7x64 half_vertical_right:12x64 mojang:11x64 piglin:11x64 rhombus:11x64 shield_base:42x64 shield_base_nopattern:42x64 skull:11x64 small_stripes:12x64 square_bottom_left:7x64 square_bottom_right:12x64 square_top_left:7x64 square_top_right:12x64 straight_cross:12x64 stripe_bottom:12x64 stripe_center:9x64 stripe_downleft:12x64 stripe_downright:12x64 stripe_left:6x64 stripe_middle:12x64 stripe_right:12x64 stripe_top:12x64 triangle_bottom:12x64 triangle_top:12x64 triangles_bottom:12x64 triangles_top:12x64
+## entity/shulker/
+shulker:64x64 shulker_black:64x64 shulker_blue:64x64 shulker_brown:64x64 shulker_cyan:64x64 shulker_gray:64x64 shulker_green:64x64 shulker_light_blue:64x64 shulker_light_gray:64x64 shulker_lime:64x64 shulker_magenta:64x64 shulker_orange:64x64 shulker_pink:64x64 shulker_purple:64x64 shulker_red:64x64 shulker_white:64x64 shulker_yellow:64x64 spark:52x32
+## entity/silverfish/
+silverfish:46x32
+## entity/skeleton/
+bogged:56x32 bogged_overlay:56x32 parched:64x64 skeleton:48x32 stray:48x32 stray_overlay:56x32 wither_skeleton:48x32
+## entity/slime/
+magmacube:64x64 slime:40x32
+## entity/sniffer/
+sniffer:64x64 snifflet:56x64
+## entity/snow_golem/
+snow_golem:60x64
+## entity/spider/
+cave_spider:64x32 spider:64x32 spider_eyes:49x32
+## entity/squid/
+glow_squid:56x32 glow_squid_baby:32x32 squid:56x32 squid_baby:32x32
+## entity/strider/
+strider:32x64 strider_baby:30x32 strider_cold:32x64 strider_cold_baby:32x32
+## entity/sulfur_cube/
+sulfur_cube_inner:32x64 sulfur_cube_inner_small:32x64 sulfur_cube_outer:36x64 sulfur_cube_outer_small:40x64
+## entity/tadpole/
+tadpole
+## entity/trident/
+trident:24x32 trident_riptide:64x64
+## entity/turtle/
+turtle:70x50 turtle_baby
+## entity/villager/
+villager:64x64 villager_baby:44x64
+## entity/villager/baby/
+desert:44x64 jungle:44x64 plains:44x64 savanna:44x64 snow:44x64 swamp:44x64 taiga:44x64
+## entity/villager/profession/
+armorer:64x64 butcher:64x64 cartographer:48x64 cleric:64x64 farmer:64x64 fisherman:64x64 fletcher:64x64 leatherworker:64x64 librarian:64x64 mason:63x64 nitwit:64x64 shepherd:64x64 toolsmith:28x64 weaponsmith:64x64
+## entity/villager/profession_level/
+diamond:13x64 emerald:13x64 gold:13x64 iron:13x64 stone:14x64
+## entity/villager/type/
+desert:64x64 jungle:64x64 plains:64x64 savanna:64x64 snow:64x64 swamp:64x64 taiga:64x64
+## entity/wandering_trader/
+wandering_trader:64x64
+## entity/warden/
+warden:50x64 warden_bioluminescent_layer:46x64 warden_heart:12x64 warden_pulsating_spots_1:50x64 warden_pulsating_spots_2:47x64
+## entity/witch/
+witch:32x64
+## entity/wither/
+wither:56x64 wither_armor:64x64 wither_invulnerable:56x64
+## entity/wolf/
+wolf:51x32 wolf_angry:51x32 wolf_angry_baby:30x32 wolf_armor_crackiness_high:51x32 wolf_armor_crackiness_low:44x32 wolf_armor_crackiness_medium:51x32 wolf_ashen:51x32 wolf_ashen_angry:51x32 wolf_ashen_angry_baby:30x32 wolf_ashen_baby:30x32 wolf_ashen_tame:51x32 wolf_ashen_tame_baby:30x32 wolf_baby:30x32 wolf_black:51x32 wolf_black_angry:51x32 wolf_black_angry_baby:30x32 wolf_black_baby:30x32 wolf_black_tame:51x32 wolf_black_tame_baby:30x32 wolf_chestnut:51x32 wolf_chestnut_angry:51x32 wolf_chestnut_angry_baby:30x32 wolf_chestnut_baby:30x32 wolf_chestnut_tame:51x32 wolf_chestnut_tame_baby:30x32 wolf_collar:51x32 wolf_collar_baby:17x32 wolf_rusty:51x32 wolf_rusty_angry:51x32 wolf_rusty_angry_baby:30x32 wolf_rusty_baby:30x32 wolf_rusty_tame:51x32 wolf_rusty_tame_baby:30x32 wolf_snowy:51x32 wolf_snowy_angry:51x32 wolf_snowy_angry_baby:30x32 wolf_snowy_baby:30x32 wolf_snowy_tame:51x32 wolf_snowy_tame_baby:30x32 wolf_spotted:51x32 wolf_spotted_angry:51x32 wolf_spotted_angry_baby:30x32 wolf_spotted_baby:30x32 wolf_spotted_tame:51x32 wolf_spotted_tame_baby:30x32 wolf_striped:51x32 wolf_striped_angry:51x32 wolf_striped_angry_baby:30x32 wolf_striped_baby:30x32 wolf_striped_tame:51x32 wolf_striped_tame_baby:30x32 wolf_tame:51x32 wolf_tame_baby:30x32 wolf_woods:51x32 wolf_woods_angry:51x32 wolf_woods_angry_baby:30x32 wolf_woods_baby:30x32 wolf_woods_tame:51x32 wolf_woods_tame_baby:30x32
+## entity/zombie/
+drowned:56x64 drowned_baby:44x64 drowned_outer_layer:56x64 drowned_outer_layer_baby:59x64 frostbite:56x64 frostbite_baby:44x64 frostbite_outer_layer:56x64 husk:56x64 husk_baby:44x64 zombie:56x64 zombie_baby:44x64
+## entity/zombie_villager/
+zombie_villager:60x64 zombie_villager_baby:32x64
+## entity/zombie_villager/baby/
+desert:32x64 jungle:32x64 plains:56x64 savanna:32x64 snow:32x64 swamp:32x64 taiga:32x64
+## entity/zombie_villager/profession/
+armorer:64x64 butcher:64x64 cartographer:48x64 cleric:64x64 farmer:64x64 fisherman:64x64 fletcher:64x64 leatherworker:64x64 librarian:64x64 mason:63x64 nitwit:64x64 shepherd:64x64 toolsmith:28x64 weaponsmith:64x64
+## entity/zombie_villager/profession_level/
+diamond:13x64 emerald:13x64 gold:13x64 iron:13x64 stone:14x64
+## entity/zombie_villager/type/
+desert:64x64 jungle:60x64 plains:60x64 savanna:64x64 snow:64x64 swamp:64x64 taiga:64x64
+
+# effect/
+## effect/
+dither:8x8

@@ -1,0 +1,20 @@
+# name codepoint(hex) advance(px) - font bookui:vanilla (client textures), generated
+icon_heart e500 8
+icon_check e501 10
+icon_sword e502 9
+icon_boot e503 9
+icon_shield e504 9
+icon_star e505 9
+icon_map e506 9
+icon_chest e507 8
+icon_eye e508 9
+icon_lock e509 7
+icon_clock e50a 9
+icon_pin e50b 9
+icon_gold e50c 9
+head_allay e50d 9
+head_piglin e50e 9
+head_warden e50f 9
+head_enderman e510 9
+head_breeze e511 9
+head_creeper e512 8

@@ -1,0 +1,9 @@
+{
+  "title": { "en": "BookUI Editor Wiki", "es": "Wiki de BookUI Editor" },
+  "source": "https://github.com/Obed-source/BookUI-web/blob/master/wiki",
+  "links": [
+    [{ "en": "Plugin", "es": "Plugin" }, "https://github.com/Obed-source/BookUI"],
+    [{ "en": "Source code", "es": "Código fuente" }, "https://github.com/Obed-source/BookUI-web"]
+  ],
+  "pages": ["index", "writing", "elements", "pictures", "code", "export", "ai", "hosting", "problems"]
+}

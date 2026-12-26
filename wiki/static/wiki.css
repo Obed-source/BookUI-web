@@ -1,0 +1,53 @@
+:root { color-scheme: dark; --bg: #1b1b1b; --side: #202020; --raised: #2b2b2b; --line: #ffffff1c; --text: #e2e2e2; --dim: #a6a6a6; --link: #7db4ea; --primary: #3b80c9; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+header { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; min-height: 48px; padding: 8px 20px; background: var(--side); border-bottom: 1px solid var(--line); font-size: 14px; }
+header a { color: var(--dim); text-decoration: none; }
+header .name { display: flex; align-items: center; gap: 8px; color: var(--text); font-weight: 600; }
+header .name img { image-rendering: pixelated; }
+header nav { display: flex; gap: 16px; }
+header .links { margin-left: auto; }
+header [aria-current] { color: var(--text); font-weight: 600; }
+.cols { display: grid; grid-template-columns: 230px minmax(0, 1fr); max-width: 1160px; margin: auto; }
+.menu { padding: 28px 12px; font-size: 14px; }
+.menu nav { position: sticky; top: 76px; }
+.menu summary { display: none; }
+.menu a { display: block; padding: 5px 12px; color: var(--dim); text-decoration: none; border-radius: 3px; }
+.menu a:hover { background: var(--raised); color: var(--text); }
+.menu a[aria-current] { background: var(--raised); color: #fff; }
+main { min-width: 0; max-width: 800px; padding: 28px 32px 64px; }
+h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+h1 { margin: 0 0 16px; font-size: 30px; }
+h2 { margin: 40px 0 12px; font-size: 21px; }
+h3 { margin: 28px 0 8px; font-size: 17px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+img { max-width: 100%; height: auto; border-radius: 3px; }
+code { padding: 1px 5px; background: var(--raised); border-radius: 3px; font: .875em/1.5 "Cascadia Mono", Consolas, monospace; overflow-wrap: anywhere; }
+pre { margin: 0 0 18px; padding: 14px 16px; overflow-x: auto; background: #141414; border: 1px solid var(--line); border-radius: 3px; }
+pre code { padding: 0; background: none; overflow-wrap: normal; font-size: 13.5px; }
+.table { margin: 0 0 18px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { padding: 8px 12px 8px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 600; }
+td code { overflow-wrap: normal; }
+blockquote { margin: 0 0 18px; padding: 10px 16px; background: var(--raised); border-radius: 3px; }
+blockquote p { margin: 0; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
+.steps { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.steps a { text-decoration: none; }
+.steps small { display: block; color: var(--dim); }
+.steps .next { margin-left: auto; text-align: right; }
+@media (max-width: 800px) {
+  .cols { display: block; }
+  .menu { padding: 0; border-bottom: 1px solid var(--line); }
+  .menu summary { display: list-item; padding: 12px 20px; cursor: pointer; }
+  .menu nav { position: static; padding: 0 8px 12px; }
+  main { padding: 24px 20px 48px; }
+  header .links { margin-left: 0; }
+}
