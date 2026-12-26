@@ -1,6 +1,6 @@
 # BookUI Editor
 
-![View online](https://img.shields.io/badge/view_online-coming_soon-lightgrey)
+[![View online](https://img.shields.io/badge/view-online-brightgreen)](https://bookui.obed-source.workers.dev)
 [![Release](https://img.shields.io/github/v/release/Obed-source/BookUI-web?label=release&color=brightgreen)](https://github.com/Obed-source/BookUI-web/releases/latest)
 [![Check](https://img.shields.io/github/actions/workflow/status/Obed-source/BookUI-web/check.yml?branch=master&label=build)](https://github.com/Obed-source/BookUI-web/actions)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-007ec6)](https://www.python.org/downloads/)
@@ -17,7 +17,7 @@ A visual editor for interactive Minecraft books, in the browser. The books are e
 - English and Spanish.
 - Your books stay in your browser. There are no accounts, and nothing is uploaded.
 
-**View online** (coming soon) · **[Download](https://github.com/Obed-source/BookUI-web/releases/latest)** · **[Wiki in English](wiki/en/index.md)** · **[Wiki en español](wiki/es/index.md)** · **[Plugin](https://github.com/Obed-source/BookUI)**
+**[View online](https://bookui.obed-source.workers.dev)** · **[Download](https://github.com/Obed-source/BookUI-web/releases/latest)** · **[Wiki in English](wiki/en/index.md)** · **[Wiki en español](wiki/es/index.md)** · **[Plugin](https://github.com/Obed-source/BookUI)**
 
 ## Run it on your computer
 
