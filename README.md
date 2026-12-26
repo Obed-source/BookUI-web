@@ -66,6 +66,10 @@ They belong to Mojang and are not in this repository. The build takes them from 
 | `static/` | Files that go to the site as they are |
 | `build.py` | Builds `dist/` |
 
+## License
+
+The code is under the [MIT license](LICENSE). It does not cover the pictures of Minecraft or those inside the sample books, which belong to their owners.
+
 ---
 
 BookUI is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft. The pictures of the game belong to Mojang.
